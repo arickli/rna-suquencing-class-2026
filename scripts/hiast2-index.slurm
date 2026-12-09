@@ -9,6 +9,8 @@
 #SBATCH --mail-type=begin,end
 #SBATCH --output=/data/users/arickli/rna-seq-class/output/mapping/output_hisat2-index_%j.o
 #SBATCH --error=/data/users/arickli/rna-seq-class/output/mapping/error_hisat2-index_%j.e
+#SBATCH --account=class-467713-ws-2026
+
 
 REFDIR="/data/users/arickli/rna-seq-class/ref-genome"
 FASTA_GZ="${REFDIR}/Mus_musculus.GRCm39.dna.primary_assembly.fa.gz"

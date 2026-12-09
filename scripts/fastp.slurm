@@ -12,7 +12,7 @@
 #SBATCH --mail-type=begin,end
 #SBATCH --output=/data/users/arickli/rna-seq-class/output/fastp/output_fastp_%A_%a.o
 #SBATCH --error=/data/users/arickli/rna-seq-class/output/fastp/error_fastp_%A_%a.e
-
+#SBATCH --account=class-467713-ws-2026
 
 DATASTORE="/data/courses/rnaseq_course/toxoplasma_de/reads_Blood"
 OUTDIR="/data/users/arickli/rna-seq-class/output/fastp/"

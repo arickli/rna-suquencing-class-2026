@@ -11,6 +11,7 @@
 #SBATCH --mail-type=begin,end
 #SBATCH --output=/data/users/arickli/rna-seq-class/output/fastqc_20261106/output_fastqc_%j_%x.o
 #SBATCH --error=/data/users/arickli/rna-seq-class/output/fastqc_20261106/error_fastqc_%j_%x.e
+#SBATCH --account=class-467713-ws-2026
 
 
 DATASTORE="/data/courses/rnaseq_course/toxoplasma_de/reads_Blood"

@@ -10,7 +10,7 @@
 #SBATCH --mail-type=begin,end
 #SBATCH --output=/data/users/arickli/rna-seq-class/output/counts/output_featureCount_%j.o
 #SBATCH --error=/data/users/arickli/rna-seq-class/output/counts/error_featureCount_%j.e
-
+#SBATCH --account=class-467713-ws-2026
 
 
 mkdir -p output/counts

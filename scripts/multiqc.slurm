@@ -11,6 +11,7 @@
 #SBATCH --mail-type=begin,end
 #SBATCH --output=/data/users/arickli/rna-seq-class/output/multiqc_20261106/output_fastqc_%j_%x.o
 #SBATCH --error=/data/users/arickli/rna-seq-class/output/multiqc_20261106/error_fastqc_%j_%x.e
+#SBATCH --account=class-467713-ws-2026
 
 
 OUTDIR="/data/users/arickli/rna-seq-class/output/counts"

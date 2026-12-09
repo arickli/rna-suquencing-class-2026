@@ -11,6 +11,8 @@
 #SBATCH --mail-type=begin,end
 #SBATCH --output=/data/users/arickli/rna-seq-class/output/mapping/output_mapping_%A_%a.o
 #SBATCH --error=/data/users/arickli/rna-seq-class/output/mapping/error_mapping_%A_%a.e
+#SBATCH --account=class-467713-ws-2026
+
 
 READDIR="/data/users/arickli/rna-seq-class/output/fastp"
 OUTDIR="/data/users/arickli/rna-seq-class/output/mapping"
