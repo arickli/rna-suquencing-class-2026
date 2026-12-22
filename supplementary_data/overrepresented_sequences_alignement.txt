@@ -1,0 +1,3565 @@
+RID: EVN6J16S016	
+Job Title:20 sequences (seq_1)				
+Program: BLASTN 
+Database: core_nt Core nucleotide BLAST database
+Query #1: seq_1 Query ID: lcl|Query_1694694 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 4738       XR_015647735.1   
+PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA      Mus caroli      Ryukyu mouse    10089      93.5   93.5  100%  1e-15 100.00 4745       XR_015046481.1   
+PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA...        Ictidomys tr... thirteen-lin... 43179      93.5   93.5  100%  1e-15 100.00 4741       XR_013432577.1   
+PREDICTED: Numenius arquata 28S ribosomal RNA (LOC141477857),...  Numenius arq... Eurasian curlew 31919      93.5   93.5  100%  1e-15 100.00 4214       XR_012463787.1   
+PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330),... Castor canad... American beaver 51338      93.5   93.5  100%  1e-15 100.00 5056       XR_012444941.1   
+PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA   Vicugna pacos   alpaca          30538      93.5   93.5  100%  1e-15 100.00 5183       XR_012067983.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4915       XR_011501418.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139043400), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4936       XR_011500492.1   
+PREDICTED: Dipodomys merriami 28S ribosomal RNA (LOC138820191)... Dipodomys me... Merriam's ka... 94247      93.5   93.5  100%  1e-15 100.00 4911       XR_011369777.1   
+PREDICTED: Agelaius tricolor 28S ribosomal RNA (LOC139605173),... Agelaius tri... tricolored b... 9191       93.5   93.5  100%  1e-15 100.00 4321       XR_011684270.1   
+
+
+Alignments:
+
+>PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568), rRNA
+Sequence ID: XR_015647735.1 Length: 4738
+Range 1: 3486 to 3535
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3535  CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  3486
+
+
+
+
+>PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA
+Sequence ID: XR_015046481.1 Length: 4745
+Range 1: 3493 to 3542
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3542  CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  3493
+
+
+
+
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372617), rRNA
+Sequence ID: XR_013432577.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372618), rRNA
+Sequence ID: XR_013432578.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372619), rRNA
+Sequence ID: XR_013432579.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144373794), rRNA
+Sequence ID: XR_013433352.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374292), rRNA
+Sequence ID: XR_013433744.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374294), rRNA
+Sequence ID: XR_013433746.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374295), rRNA
+Sequence ID: XR_013433747.1 Length: 4741 
+Range 1: 3502 to 3551
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3551  CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  3502
+
+
+
+
+>PREDICTED: Numenius arquata 28S ribosomal RNA (LOC141477857), rRNA
+Sequence ID: XR_012463787.1 Length: 4214
+Range 1: 3054 to 3103
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3103  CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  3054
+
+
+
+
+>PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330), rRNA
+Sequence ID: XR_012444941.1 Length: 5056
+Range 1: 3758 to 3807
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3807  CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  3758
+
+
+
+
+>PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA
+Sequence ID: XR_012067983.1 Length: 5183
+Range 1: 3913 to 3962
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3962  CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  3913
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA
+Sequence ID: XR_011501418.1 Length: 4915
+Range 1: 3641 to 3690
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3690  CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  3641
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139043400), rRNA
+Sequence ID: XR_011500492.1 Length: 4936
+Range 1: 3663 to 3712
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3712  CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  3663
+
+
+
+
+>PREDICTED: Dipodomys merriami 28S ribosomal RNA (LOC138820191), rRNA
+Sequence ID: XR_011369777.1 Length: 4911
+Range 1: 3647 to 3696
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3696  CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  3647
+
+
+
+
+>PREDICTED: Agelaius tricolor 28S ribosomal RNA (LOC139605173), rRNA
+Sequence ID: XR_011684270.1 Length: 4321
+Range 1: 3150 to 3199
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3199  CTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGCG  3150
+
+
+
+
+
+Query #2: seq_2 Query ID: lcl|Query_1694695 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Lissotriton helveticus 28S ribosomal RNA...            Lissotriton ... palmate newt    256425     93.5   93.5  100%  1e-15 100.00 3835       XR_013602209.1   
+PREDICTED: Centroberyx gerrardi 28S ribosomal RNA...              Centroberyx ... bight redfish   166262     93.5   93.5  100%  1e-15 100.00 3926       XR_013507061.1   
+PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA...        Ictidomys tr... thirteen-lin... 43179      93.5   93.5  100%  1e-15 100.00 4741       XR_013432577.1   
+PREDICTED: Paramormyrops kingsleyae 28S ribosomal RNA...          Paramormyrop... NA              1676925    93.5   93.5  100%  1e-15 100.00 4036       XR_011987472.1   
+PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998985)... Anas platyrh... mallard         8839       93.5   93.5  100%  1e-15 100.00 4027       XR_011803932.1   
+PREDICTED: Erythrolamprus reginae 28S ribosomal RNA...            Erythrolampr... royal ground... 121349     93.5   93.5  100%  1e-15 100.00 3969       XR_011560139.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4915       XR_011501418.1   
+PREDICTED: Dipodomys merriami 28S ribosomal RNA (LOC138820191)... Dipodomys me... Merriam's ka... 94247      93.5   93.5  100%  1e-15 100.00 4911       XR_011369777.1   
+PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146345958... Heloderma su... Gila monster    8554       93.5   93.5  100%  1e-15 100.00 3907       XR_014791369.1   
+PREDICTED: Engystomops pustulosus 28S ribosomal RNA...            Engystomops ... Tungara frog    76066      93.5   93.5  100%  1e-15 100.00 4358       XR_011852608.1   
+
+
+Alignments:
+
+>PREDICTED: Lissotriton helveticus 28S ribosomal RNA (LOC144786431), rRNA
+Sequence ID: XR_013602209.1 Length: 3835
+Range 1: 360 to 409
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  409  GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  360
+
+
+
+
+>PREDICTED: Centroberyx gerrardi 28S ribosomal RNA (LOC144542065), rRNA
+Sequence ID: XR_013507061.1 Length: 3926
+Range 1: 360 to 409
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  409  GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  360
+
+
+
+
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372617), rRNA
+Sequence ID: XR_013432577.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372618), rRNA
+Sequence ID: XR_013432578.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372619), rRNA
+Sequence ID: XR_013432579.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144373794), rRNA
+Sequence ID: XR_013433352.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374292), rRNA
+Sequence ID: XR_013433744.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374294), rRNA
+Sequence ID: XR_013433746.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374295), rRNA
+Sequence ID: XR_013433747.1 Length: 4741 
+Range 1: 363 to 412
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  412  GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  363
+
+
+
+
+>PREDICTED: Paramormyrops kingsleyae 28S ribosomal RNA (LOC140585516), rRNA
+Sequence ID: XR_011987472.1 Length: 4036
+Range 1: 361 to 410
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  410  GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  361
+
+
+
+
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998985), rRNA
+Sequence ID: XR_011803932.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998986), rRNA
+Sequence ID: XR_011803933.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998987), rRNA
+Sequence ID: XR_011803934.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998988), rRNA
+Sequence ID: XR_011803935.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998989), rRNA
+Sequence ID: XR_011803936.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998991), rRNA
+Sequence ID: XR_011803938.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998992), rRNA
+Sequence ID: XR_011803939.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140000094), rRNA
+Sequence ID: XR_011805382.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140000096), rRNA
+Sequence ID: XR_011805384.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140000097), rRNA
+Sequence ID: XR_011805385.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140000098), rRNA
+Sequence ID: XR_011805386.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140000099), rRNA
+Sequence ID: XR_011805387.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001043), rRNA
+Sequence ID: XR_011806216.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC119714765), rRNA
+Sequence ID: XR_011806356.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001282), rRNA
+Sequence ID: XR_011806357.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001283), rRNA
+Sequence ID: XR_011806358.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001284), rRNA
+Sequence ID: XR_011806359.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001285), rRNA
+Sequence ID: XR_011806360.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001286), rRNA
+Sequence ID: XR_011806361.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001288), rRNA
+Sequence ID: XR_011806363.1 Length: 4027 
+Range 1: 364 to 413
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  413  GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  364
+
+
+
+
+>PREDICTED: Erythrolamprus reginae 28S ribosomal RNA (LOC139173709), rRNA
+Sequence ID: XR_011560139.1 Length: 3969
+Range 1: 365 to 414
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  414  GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  365
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA
+Sequence ID: XR_011501418.1 Length: 4915
+Range 1: 363 to 412
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  412  GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  363
+
+
+
+
+>PREDICTED: Dipodomys merriami 28S ribosomal RNA (LOC138820191), rRNA
+Sequence ID: XR_011369777.1 Length: 4911
+Range 1: 363 to 412
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  412  GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  363
+
+
+
+
+>PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146345958), rRNA
+Sequence ID: XR_014791369.1 Length: 3907
+>PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146346279), rRNA
+Sequence ID: XR_014791370.1 Length: 3907 
+Range 1: 365 to 414
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  414  GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  365
+
+
+
+
+>PREDICTED: Engystomops pustulosus 28S ribosomal RNA (LOC140112326), rRNA
+Sequence ID: XR_011852608.1 Length: 4358
+Range 1: 366 to 415
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  415  GCCCTCTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTA  366
+
+
+
+
+
+Query #3: seq_3 Query ID: lcl|Query_1694696 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 4738       XR_015647735.1   
+PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA      Mus caroli      Ryukyu mouse    10089      93.5   93.5  100%  1e-15 100.00 4745       XR_015046481.1   
+PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA...        Ictidomys tr... thirteen-lin... 43179      93.5   93.5  100%  1e-15 100.00 4741       XR_013432577.1   
+PREDICTED: Numenius arquata 28S ribosomal RNA (LOC141477857),...  Numenius arq... Eurasian curlew 31919      93.5   93.5  100%  1e-15 100.00 4214       XR_012463787.1   
+PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330),... Castor canad... American beaver 51338      93.5   93.5  100%  1e-15 100.00 5056       XR_012444941.1   
+PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA   Vicugna pacos   alpaca          30538      93.5   93.5  100%  1e-15 100.00 5183       XR_012067983.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4915       XR_011501418.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139043400), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4936       XR_011500492.1   
+PREDICTED: Dipodomys merriami 28S ribosomal RNA (LOC138820191)... Dipodomys me... Merriam's ka... 94247      93.5   93.5  100%  1e-15 100.00 4911       XR_011369777.1   
+PREDICTED: Agelaius tricolor 28S ribosomal RNA (LOC139605173),... Agelaius tri... tricolored b... 9191       93.5   93.5  100%  1e-15 100.00 4321       XR_011684270.1   
+
+
+Alignments:
+
+>PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568), rRNA
+Sequence ID: XR_015647735.1 Length: 4738
+Range 1: 3487 to 3536
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3536  GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  3487
+
+
+
+
+>PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA
+Sequence ID: XR_015046481.1 Length: 4745
+Range 1: 3494 to 3543
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3543  GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  3494
+
+
+
+
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372617), rRNA
+Sequence ID: XR_013432577.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372618), rRNA
+Sequence ID: XR_013432578.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372619), rRNA
+Sequence ID: XR_013432579.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144373794), rRNA
+Sequence ID: XR_013433352.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374292), rRNA
+Sequence ID: XR_013433744.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374294), rRNA
+Sequence ID: XR_013433746.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374295), rRNA
+Sequence ID: XR_013433747.1 Length: 4741 
+Range 1: 3503 to 3552
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3552  GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  3503
+
+
+
+
+>PREDICTED: Numenius arquata 28S ribosomal RNA (LOC141477857), rRNA
+Sequence ID: XR_012463787.1 Length: 4214
+Range 1: 3055 to 3104
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3104  GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  3055
+
+
+
+
+>PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330), rRNA
+Sequence ID: XR_012444941.1 Length: 5056
+Range 1: 3759 to 3808
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3808  GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  3759
+
+
+
+
+>PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA
+Sequence ID: XR_012067983.1 Length: 5183
+Range 1: 3914 to 3963
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3963  GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  3914
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA
+Sequence ID: XR_011501418.1 Length: 4915
+Range 1: 3642 to 3691
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3691  GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  3642
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139043400), rRNA
+Sequence ID: XR_011500492.1 Length: 4936
+Range 1: 3664 to 3713
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3713  GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  3664
+
+
+
+
+>PREDICTED: Dipodomys merriami 28S ribosomal RNA (LOC138820191), rRNA
+Sequence ID: XR_011369777.1 Length: 4911
+Range 1: 3648 to 3697
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3697  GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  3648
+
+
+
+
+>PREDICTED: Agelaius tricolor 28S ribosomal RNA (LOC139605173), rRNA
+Sequence ID: XR_011684270.1 Length: 4321
+Range 1: 3151 to 3200
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3200  GCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATCCATTCATGCGC  3151
+
+
+
+
+
+Query #4: seq_4 Query ID: lcl|Query_1694697 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 4738       XR_015647735.1   
+PREDICTED: Theropithecus gelada 28S ribosomal RNA...              Theropithecu... gelada          9565       93.5   93.5  100%  1e-15 100.00 4811       XR_015256386.1   
+PREDICTED: Myodes glareolus 28S ribosomal RNA (LOC148117073),...  Myodes glare... Bank vole       447135     93.5   93.5  100%  1e-15 100.00 4567       XR_015737205.1   
+PREDICTED: Theropithecus gelada 28S ribosomal RNA...              Theropithecu... gelada          9565       93.5   93.5  100%  1e-15 100.00 4814       XR_015256688.1   
+PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA      Mus caroli      Ryukyu mouse    10089      93.5   93.5  100%  1e-15 100.00 4745       XR_015046481.1   
+PREDICTED: Lissotriton helveticus 28S ribosomal RNA...            Lissotriton ... palmate newt    256425     93.5   93.5  100%  1e-15 100.00 3835       XR_013600160.1   
+PREDICTED: Lissotriton helveticus 28S ribosomal RNA...            Lissotriton ... palmate newt    256425     93.5   93.5  100%  1e-15 100.00 3835       XR_013602209.1   
+PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA...        Ictidomys tr... thirteen-lin... 43179      93.5   93.5  100%  1e-15 100.00 4741       XR_013432577.1   
+PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330),... Castor canad... American beaver 51338      93.5   93.5  100%  1e-15 100.00 5056       XR_012444941.1   
+PREDICTED: Rhinoderma darwinii 28S ribosomal RNA (LOC142702660... Rhinoderma d... NA              43563      93.5   93.5  100%  1e-15 100.00 4343       XR_012867215.1   
+
+
+Alignments:
+
+>PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568), rRNA
+Sequence ID: XR_015647735.1 Length: 4738
+Range 1: 4286 to 4335
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4335  GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  4286
+
+
+
+
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147585874), rRNA
+Sequence ID: XR_015256386.1 Length: 4811
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147585262), rRNA
+Sequence ID: XR_015256506.1 Length: 4811 
+Range 1: 4376 to 4425
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4425  GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  4376
+
+
+
+
+>PREDICTED: Myodes glareolus 28S ribosomal RNA (LOC148117073), rRNA
+Sequence ID: XR_015737205.1 Length: 4567
+Range 1: 4061 to 4110
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4110  GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  4061
+
+
+
+
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147584974), rRNA
+Sequence ID: XR_015256688.1 Length: 4814
+Range 1: 4379 to 4428
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4428  GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  4379
+
+
+
+
+>PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA
+Sequence ID: XR_015046481.1 Length: 4745
+Range 1: 4294 to 4343
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4343  GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  4294
+
+
+
+
+>PREDICTED: Lissotriton helveticus 28S ribosomal RNA (LOC144774245), rRNA
+Sequence ID: XR_013600160.1 Length: 3835
+Range 1: 3460 to 3509
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3509  GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  3460
+
+
+
+
+>PREDICTED: Lissotriton helveticus 28S ribosomal RNA (LOC144786431), rRNA
+Sequence ID: XR_013602209.1 Length: 3835
+Range 1: 3460 to 3509
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3509  GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  3460
+
+
+
+
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372617), rRNA
+Sequence ID: XR_013432577.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372618), rRNA
+Sequence ID: XR_013432578.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372619), rRNA
+Sequence ID: XR_013432579.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144373794), rRNA
+Sequence ID: XR_013433352.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374292), rRNA
+Sequence ID: XR_013433744.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374294), rRNA
+Sequence ID: XR_013433746.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374295), rRNA
+Sequence ID: XR_013433747.1 Length: 4741 
+Range 1: 4303 to 4352
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4352  GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  4303
+
+
+
+
+>PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330), rRNA
+Sequence ID: XR_012444941.1 Length: 5056
+Range 1: 4592 to 4641
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4641  GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  4592
+
+
+
+
+>PREDICTED: Rhinoderma darwinii 28S ribosomal RNA (LOC142702660), rRNA
+Sequence ID: XR_012867215.1 Length: 4343
+Range 1: 3965 to 4014
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4014  GCCCCATTGGCTCCTCAGCCAAGCACATACACCAAATGTCTGAACCTGCG  3965
+
+
+
+
+
+Query #5: seq_5 Query ID: lcl|Query_1694698 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rhinolophus sinicus 18S ribosomal RNA (LOC141569071... Rhinolophus ... Chinese rufo... 89399      93.5   93.5  100%  1e-15 100.00 1858       XR_012492466.2   
+PREDICTED: Theropithecus gelada 18S ribosomal RNA...              Theropithecu... gelada          9565       93.5   93.5  100%  1e-15 100.00 1866       XR_015256609.1   
+PREDICTED: Mus caroli 18S ribosomal RNA (LOC146999704), rRNA      Mus caroli      Ryukyu mouse    10089      93.5   93.5  100%  1e-15 100.00 1878       XR_015046438.1   
+PREDICTED: Triturus cristatus 18S ribosomal RNA (LOC146870273)... Triturus cri... warty newt      8323       93.5   93.5  100%  1e-15 100.00 1817       XR_014960152.1   
+PREDICTED: Lissotriton helveticus 18S ribosomal RNA...            Lissotriton ... palmate newt    256425     93.5   93.5  100%  1e-15 100.00 1819       XR_013599261.1   
+PREDICTED: Lissotriton vulgaris 18S ribosomal RNA...              Lissotriton ... common newt     8324       93.5   93.5  100%  1e-15 100.00 1830       XR_015299605.1   
+PREDICTED: Callospermophilus lateralis 18S ribosomal RNA...       Callospermop... golden-mantl... 76772      93.5   93.5  100%  1e-15 100.00 1869       XR_013155082.1   
+PREDICTED: Rattus norvegicus 18S ribosomal RNA (LOC147997519),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 1863       XR_015647792.1   
+PREDICTED: Microtus pennsylvanicus 18S ribosomal RNA...           Microtus pen... meadow vole     10058      93.5   93.5  100%  1e-15 100.00 1869       XR_012911941.1   
+PREDICTED: Microtus pennsylvanicus 18S ribosomal RNA...           Microtus pen... meadow vole     10058      93.5   93.5  100%  1e-15 100.00 1869       XR_012907358.1   
+
+
+Alignments:
+
+>PREDICTED: Rhinolophus sinicus 18S ribosomal RNA (LOC141569071), rRNA
+Sequence ID: XR_012492466.2 Length: 1858
+Range 1: 1645 to 1694
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1694  GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  1645
+
+
+
+
+>PREDICTED: Theropithecus gelada 18S ribosomal RNA (LOC147585061), rRNA
+Sequence ID: XR_015256609.1 Length: 1866
+Range 1: 1651 to 1700
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1700  GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  1651
+
+
+
+
+>PREDICTED: Mus caroli 18S ribosomal RNA (LOC146999704), rRNA
+Sequence ID: XR_015046438.1 Length: 1878
+Range 1: 1663 to 1712
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1712  GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  1663
+
+
+
+
+>PREDICTED: Triturus cristatus 18S ribosomal RNA (LOC146870273), rRNA
+Sequence ID: XR_014960152.1 Length: 1817
+Range 1: 1603 to 1652
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1652  GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  1603
+
+
+
+
+>PREDICTED: Lissotriton helveticus 18S ribosomal RNA (LOC144771319), rRNA
+Sequence ID: XR_013599261.1 Length: 1819
+Range 1: 1605 to 1654
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1654  GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  1605
+
+
+
+
+>PREDICTED: Lissotriton vulgaris 18S ribosomal RNA (LOC147698592), rRNA
+Sequence ID: XR_015299605.1 Length: 1830
+Range 1: 1605 to 1654
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1654  GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  1605
+
+
+
+
+>PREDICTED: Callospermophilus lateralis 18S ribosomal RNA (LOC143640699), rRNA
+Sequence ID: XR_013155082.1 Length: 1869
+Range 1: 1654 to 1703
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1703  GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  1654
+
+
+
+
+>PREDICTED: Rattus norvegicus 18S ribosomal RNA (LOC147997519), rRNA
+Sequence ID: XR_015647792.1 Length: 1863
+Range 1: 1648 to 1697
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1697  GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  1648
+
+
+
+
+>PREDICTED: Microtus pennsylvanicus 18S ribosomal RNA (LOC142858050), rRNA
+Sequence ID: XR_012911941.1 Length: 1869
+Range 1: 1654 to 1703
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1703  GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  1654
+
+
+
+
+>PREDICTED: Microtus pennsylvanicus 18S ribosomal RNA (LOC142833221), rRNA
+Sequence ID: XR_012907358.1 Length: 1869
+>PREDICTED: Microtus pennsylvanicus 18S ribosomal RNA (LOC142833222), rRNA
+Sequence ID: XR_012907359.1 Length: 1869 
+Range 1: 1654 to 1703
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1703  GCGGTGTGTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGC  1654
+
+
+
+
+
+Query #6: seq_6 Query ID: lcl|Query_1694699 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 4738       XR_015647735.1   
+PREDICTED: Theropithecus gelada 28S ribosomal RNA...              Theropithecu... gelada          9565       93.5   93.5  100%  1e-15 100.00 4811       XR_015256386.1   
+PREDICTED: Myodes glareolus 28S ribosomal RNA (LOC148117073),...  Myodes glare... Bank vole       447135     93.5   93.5  100%  1e-15 100.00 4567       XR_015737205.1   
+PREDICTED: Theropithecus gelada 28S ribosomal RNA...              Theropithecu... gelada          9565       93.5   93.5  100%  1e-15 100.00 4814       XR_015256688.1   
+PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA      Mus caroli      Ryukyu mouse    10089      93.5   93.5  100%  1e-15 100.00 4745       XR_015046481.1   
+PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA...        Ictidomys tr... thirteen-lin... 43179      93.5   93.5  100%  1e-15 100.00 4741       XR_013432577.1   
+PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330),... Castor canad... American beaver 51338      93.5   93.5  100%  1e-15 100.00 5056       XR_012444941.1   
+PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA   Vicugna pacos   alpaca          30538      93.5   93.5  100%  1e-15 100.00 5183       XR_012067983.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4915       XR_011501418.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139043400), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4936       XR_011500492.1   
+
+
+Alignments:
+
+>PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568), rRNA
+Sequence ID: XR_015647735.1 Length: 4738
+Range 1: 4223 to 4272
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4223  GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  4272
+
+
+
+
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147585874), rRNA
+Sequence ID: XR_015256386.1 Length: 4811
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147585262), rRNA
+Sequence ID: XR_015256506.1 Length: 4811 
+Range 1: 4313 to 4362
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4313  GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  4362
+
+
+
+
+>PREDICTED: Myodes glareolus 28S ribosomal RNA (LOC148117073), rRNA
+Sequence ID: XR_015737205.1 Length: 4567
+Range 1: 3998 to 4047
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3998  GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  4047
+
+
+
+
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147584974), rRNA
+Sequence ID: XR_015256688.1 Length: 4814
+Range 1: 4316 to 4365
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4316  GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  4365
+
+
+
+
+>PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA
+Sequence ID: XR_015046481.1 Length: 4745
+Range 1: 4231 to 4280
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4231  GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  4280
+
+
+
+
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372617), rRNA
+Sequence ID: XR_013432577.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372618), rRNA
+Sequence ID: XR_013432578.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372619), rRNA
+Sequence ID: XR_013432579.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144373794), rRNA
+Sequence ID: XR_013433352.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374292), rRNA
+Sequence ID: XR_013433744.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374294), rRNA
+Sequence ID: XR_013433746.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374295), rRNA
+Sequence ID: XR_013433747.1 Length: 4741 
+Range 1: 4240 to 4289
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4240  GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  4289
+
+
+
+
+>PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330), rRNA
+Sequence ID: XR_012444941.1 Length: 5056
+Range 1: 4529 to 4578
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4529  GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  4578
+
+
+
+
+>PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA
+Sequence ID: XR_012067983.1 Length: 5183
+Range 1: 4659 to 4708
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4659  GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  4708
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA
+Sequence ID: XR_011501418.1 Length: 4915
+Range 1: 4402 to 4451
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4402  GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  4451
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139043400), rRNA
+Sequence ID: XR_011500492.1 Length: 4936
+Range 1: 4421 to 4470
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4421  GTTAGTTTTACCCTACTGATGATGTGTTGTTGCCATGGTAATCCTGCTCA  4470
+
+
+
+
+
+Query #7: seq_7 Query ID: lcl|Query_1694700 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rhinolophus sinicus 18S ribosomal RNA (LOC141569071... Rhinolophus ... Chinese rufo... 89399      93.5   93.5  100%  1e-15 100.00 1858       XR_012492466.2   
+PREDICTED: Rattus norvegicus 18S ribosomal RNA (LOC148006374),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 1855       XR_015685097.1   
+PREDICTED: Theropithecus gelada 18S ribosomal RNA...              Theropithecu... gelada          9565       93.5   93.5  100%  1e-15 100.00 1866       XR_015256609.1   
+PREDICTED: Callospermophilus lateralis 18S ribosomal RNA...       Callospermop... golden-mantl... 76772      93.5   93.5  100%  1e-15 100.00 1869       XR_013155082.1   
+PREDICTED: Rattus norvegicus 18S ribosomal RNA (LOC147997519),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 1863       XR_015647792.1   
+Entamoeba histolytica isolate Eh-H5 small subunit ribosomal RN... Entamoeba hi... NA              5759       93.5   93.5  100%  1e-15 100.00 705        PX068508.1       
+PREDICTED: Marmota flaviventris 18S ribosomal RNA...              Marmota flav... yellow-belli... 93162      93.5   93.5  100%  1e-15 100.00 1869       XR_011707458.1   
+PREDICTED: Eulemur rufifrons 18S ribosomal RNA (LOC138379437),... Eulemur rufi... Bennett's br... 859984     93.5   93.5  100%  1e-15 100.00 1869       XR_011232174.1   
+PREDICTED: Saccopteryx leptura 18S ribosomal RNA (LOC136387123... Saccopteryx ... lesser sac-w... 249018     93.5   93.5  100%  1e-15 100.00 1869       XR_010748082.1   
+PREDICTED: Mus caroli 18S ribosomal RNA (LOC146999751), rRNA      Mus caroli      Ryukyu mouse    10089      93.5   93.5  100%  1e-15 100.00 1872       XR_015046400.1   
+
+
+Alignments:
+
+>PREDICTED: Rhinolophus sinicus 18S ribosomal RNA (LOC141569071), rRNA
+Sequence ID: XR_012492466.2 Length: 1858
+Range 1: 1254 to 1303
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1254  CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  1303
+
+
+
+
+>PREDICTED: Rattus norvegicus 18S ribosomal RNA (LOC148006374), rRNA
+Sequence ID: XR_015685097.1 Length: 1855
+Range 1: 1250 to 1299
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1250  CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  1299
+
+
+
+
+>PREDICTED: Theropithecus gelada 18S ribosomal RNA (LOC147585061), rRNA
+Sequence ID: XR_015256609.1 Length: 1866
+Range 1: 1258 to 1307
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1258  CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  1307
+
+
+
+
+>PREDICTED: Callospermophilus lateralis 18S ribosomal RNA (LOC143640699), rRNA
+Sequence ID: XR_013155082.1 Length: 1869
+Range 1: 1261 to 1310
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1261  CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  1310
+
+
+
+
+>PREDICTED: Rattus norvegicus 18S ribosomal RNA (LOC147997519), rRNA
+Sequence ID: XR_015647792.1 Length: 1863
+Range 1: 1256 to 1305
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1256  CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  1305
+
+
+
+
+>Entamoeba histolytica isolate Eh-H5 small subunit ribosomal RNA gene, partial sequence
+Sequence ID: PX068508.1 Length: 705
+Range 1: 282 to 331
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1    CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  282  CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  331
+
+
+
+
+>PREDICTED: Marmota flaviventris 18S ribosomal RNA (LOC139705539), rRNA
+Sequence ID: XR_011707458.1 Length: 1869
+Range 1: 1261 to 1310
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1261  CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  1310
+
+
+
+
+>PREDICTED: Eulemur rufifrons 18S ribosomal RNA (LOC138379437), rRNA
+Sequence ID: XR_011232174.1 Length: 1869
+>PREDICTED: Eulemur rufifrons 18S ribosomal RNA (LOC138374053), rRNA
+Sequence ID: XR_011231330.1 Length: 1869 
+Range 1: 1261 to 1310
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1261  CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  1310
+
+
+
+
+>PREDICTED: Saccopteryx leptura 18S ribosomal RNA (LOC136387123), rRNA
+Sequence ID: XR_010748082.1 Length: 1869
+Range 1: 1261 to 1310
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1261  CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  1310
+
+
+
+
+>PREDICTED: Mus caroli 18S ribosomal RNA (LOC146999751), rRNA
+Sequence ID: XR_015046400.1 Length: 1872
+Range 1: 1264 to 1313
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1264  CCTCACCCGGCCCGGACACGGACAGGATTGACAGATTGATAGCTCTTTCT  1313
+
+
+
+
+
+Query #8: seq_8 Query ID: lcl|Query_1694701 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+Mus musculus clone BAC MEF_1 45S ribosomal RNA and 18S ribosom... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 39594      OQ915117.1       
+Mus musculus clone BAC 46_1b 45S ribosomal RNA and 18S ribosom... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 45805      OQ871524.1       
+Mus musculus clone BAC 39_1c 45S ribosomal RNA and 18S ribosom... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 45671      OQ871523.1       
+Chain L5, 28S ribosomal RNA                                       Heterocephal... naked mole-rat  10181      93.5   93.5  100%  1e-15 100.00 4731       9T5C_L5          
+Mus musculus clone BAC 28_4_1 45S ribosomal RNA and 18S...        Mus musculus    house mouse     10090      93.5   168   100%  1e-15 100.00 81206      OQ871520.1       
+Mus musculus clone BAC 6_3 45S ribosomal RNA and 18S ribosomal... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 39588      OQ858940.1       
+Mus musculus clone BAC 14_1 45S ribosomal RNA and 18S ribosoma... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 45805      OQ871511.1       
+Mus musculus clone BAC 46_2 45S ribosomal RNA and 18S ribosoma... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 57210      OQ871525.1       
+Mus musculus clone BAC 8_3b 45S ribosomal RNA and 18S ribosoma... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 40742      OQ858938.1       
+Mus musculus clone BAC 8_3a 45S ribosomal RNA and 18S ribosoma... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 40742      OQ858937.1       
+
+
+Alignments:
+
+>Mus musculus clone BAC MEF_1 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ915117.1 Length: 39594
+Range 1: 5419 to 5468
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5468  CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  5419
+
+
+
+
+>Mus musculus clone BAC 46_1b 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871524.1 Length: 45805
+Range 1: 5422 to 5471
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5471  CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  5422
+
+
+
+
+>Mus musculus clone BAC 39_1c 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871523.1 Length: 45671
+Range 1: 5423 to 5472
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5472  CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  5423
+
+
+
+
+>Chain L5, 28S ribosomal RNA
+Sequence ID: 9T5C_L5 Length: 4731
+Range 1: 1475 to 1524
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1524  CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  1475
+
+
+
+
+>Mus musculus clone BAC 28_4_1 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' external transcribed spacer, 45S ribosomal RNA gene, 5' external transcribed spacer, 18S ribosomal RNA gene, internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871520.1 Length: 81206
+Range 1: 5424 to 5473
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5473  CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  5424
+
+
+
+
+Range 2: 51084 to 51123
+
+Score:75.0 bits(40), Expect:5e-10, 
+Identities:40/40(100%),  Gaps:0/40(0%), Strand: Plus/Minus
+
+Query  11     GAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  50
+              ||||||||||||||||||||||||||||||||||||||||
+Sbjct  51123  GAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  51084
+
+
+
+
+>Mus musculus clone BAC 6_3 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ858940.1 Length: 39588
+Range 1: 5419 to 5468
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5468  CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  5419
+
+
+
+
+>Mus musculus clone BAC 14_1 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871511.1 Length: 45805
+Range 1: 5422 to 5471
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5471  CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  5422
+
+
+
+
+>Mus musculus clone BAC 46_2 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871525.1 Length: 57210
+Range 1: 5422 to 5471
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5471  CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  5422
+
+
+
+
+>Mus musculus clone BAC 8_3b 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ858938.1 Length: 40742
+Range 1: 5418 to 5467
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5467  CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  5418
+
+
+
+
+>Mus musculus clone BAC 8_3a 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ858937.1 Length: 40742
+Range 1: 5418 to 5467
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5467  CGTACGTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGG  5418
+
+
+
+
+
+Query #9: seq_9 Query ID: lcl|Query_1694702 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Myodes glareolus 28S ribosomal RNA (LOC148117073),...  Myodes glare... Bank vole       447135     93.5   93.5  100%  1e-15 100.00 4567       XR_015737205.1   
+PREDICTED: Pantherophis guttatus 28S ribosomal RNA...             Pantherophis... NA              94885      93.5   93.5  100%  1e-15 100.00 3965       XR_015730501.1   
+PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146345955... Heloderma su... Gila monster    8554       93.5   93.5  100%  1e-15 100.00 3907       XR_014791566.1   
+PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146346195... Heloderma su... Gila monster    8554       93.5   93.5  100%  1e-15 100.00 3907       XR_014791556.1   
+PREDICTED: Peromyscus maniculatus bairdii 28S ribosomal RNA...    Peromyscus m... prairie deer... 230844     93.5   93.5  100%  1e-15 100.00 4638       XR_013043563.1   
+PREDICTED: Numenius arquata 28S ribosomal RNA (LOC141477857),...  Numenius arq... Eurasian curlew 31919      93.5   93.5  100%  1e-15 100.00 4214       XR_012463787.1   
+PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330),... Castor canad... American beaver 51338      93.5   93.5  100%  1e-15 100.00 5056       XR_012444941.1   
+PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999976), rRNA      Mus caroli      Ryukyu mouse    10089      93.5   93.5  100%  1e-15 100.00 4743       XR_015046324.1   
+PREDICTED: Pituophis catenifer annectens 28S ribosomal RNA...     Pituophis ca... NA              94852      93.5   93.5  100%  1e-15 100.00 3965       XR_011601541.1   
+PREDICTED: Thamnophis sirtalis 28S ribosomal RNA (LOC148047349... Thamnophis s... NA              35019      93.5   93.5  100%  1e-15 100.00 3951       XR_015696217.1   
+
+
+Alignments:
+
+>PREDICTED: Myodes glareolus 28S ribosomal RNA (LOC148117073), rRNA
+Sequence ID: XR_015737205.1 Length: 4567
+Range 1: 2163 to 2212
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2212  CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  2163
+
+
+
+
+>PREDICTED: Pantherophis guttatus 28S ribosomal RNA (LOC148111405), rRNA
+Sequence ID: XR_015730501.1 Length: 3965
+Range 1: 1997 to 2046
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2046  CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  1997
+
+
+
+
+>PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146345955), rRNA
+Sequence ID: XR_014791566.1 Length: 3907
+Range 1: 1970 to 2019
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2019  CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  1970
+
+
+
+
+>PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146346195), rRNA
+Sequence ID: XR_014791556.1 Length: 3907
+>PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146346198), rRNA
+Sequence ID: XR_014791557.1 Length: 3907
+>PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146346333), rRNA
+Sequence ID: XR_014791558.1 Length: 3907 
+Range 1: 1970 to 2019
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2019  CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  1970
+
+
+
+
+>PREDICTED: Peromyscus maniculatus bairdii 28S ribosomal RNA (LOC143267903), rRNA
+Sequence ID: XR_013043563.1 Length: 4638
+Range 1: 2247 to 2296
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2296  CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  2247
+
+
+
+
+>PREDICTED: Numenius arquata 28S ribosomal RNA (LOC141477857), rRNA
+Sequence ID: XR_012463787.1 Length: 4214
+Range 1: 2011 to 2060
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2060  CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  2011
+
+
+
+
+>PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330), rRNA
+Sequence ID: XR_012444941.1 Length: 5056
+Range 1: 2501 to 2550
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2550  CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  2501
+
+
+
+
+>PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999976), rRNA
+Sequence ID: XR_015046324.1 Length: 4743
+Range 1: 2256 to 2305
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2305  CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  2256
+
+
+
+
+>PREDICTED: Pituophis catenifer annectens 28S ribosomal RNA (LOC139326827), rRNA
+Sequence ID: XR_011601541.1 Length: 3965
+Range 1: 1997 to 2046
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2046  CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  1997
+
+
+
+
+>PREDICTED: Thamnophis sirtalis 28S ribosomal RNA (LOC148047349), rRNA
+Sequence ID: XR_015696217.1 Length: 3951
+Range 1: 1984 to 2033
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2033  CGCCACTCCGGATTCGGGGATCTGAACCCGACTCCCTTTCGATCGGCCGA  1984
+
+
+
+
+
+Query #10: seq_10 Query ID: lcl|Query_1694703 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+Mus musculus clone BAC MEF_1 45S ribosomal RNA and 18S ribosom... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 39594      OQ915117.1       
+Mus musculus clone BAC 46_1b 45S ribosomal RNA and 18S ribosom... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 45805      OQ871524.1       
+Mus musculus clone BAC 39_1c 45S ribosomal RNA and 18S ribosom... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 45671      OQ871523.1       
+Chain L5, 28S ribosomal RNA                                       Heterocephal... naked mole-rat  10181      93.5   93.5  100%  1e-15 100.00 4731       9T5C_L5          
+Mus musculus clone BAC 28_4_1 45S ribosomal RNA and 18S...        Mus musculus    house mouse     10090      93.5   177   100%  1e-15 100.00 81206      OQ871520.1       
+Mus musculus clone BAC 6_3 45S ribosomal RNA and 18S ribosomal... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 39588      OQ858940.1       
+Mus musculus clone BAC 14_1 45S ribosomal RNA and 18S ribosoma... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 45805      OQ871511.1       
+Mus musculus clone BAC 46_2 45S ribosomal RNA and 18S ribosoma... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 57210      OQ871525.1       
+Mus musculus clone BAC 8_3b 45S ribosomal RNA and 18S ribosoma... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 40742      OQ858938.1       
+Mus musculus clone BAC 8_3a 45S ribosomal RNA and 18S ribosoma... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 40742      OQ858937.1       
+
+
+Alignments:
+
+>Mus musculus clone BAC MEF_1 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ915117.1 Length: 39594
+Range 1: 5414 to 5463
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5463  GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  5414
+
+
+
+
+>Mus musculus clone BAC 46_1b 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871524.1 Length: 45805
+Range 1: 5417 to 5466
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5466  GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  5417
+
+
+
+
+>Mus musculus clone BAC 39_1c 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871523.1 Length: 45671
+Range 1: 5418 to 5467
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5467  GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  5418
+
+
+
+
+>Chain L5, 28S ribosomal RNA
+Sequence ID: 9T5C_L5 Length: 4731
+Range 1: 1470 to 1519
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1519  GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  1470
+
+
+
+
+>Mus musculus clone BAC 28_4_1 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' external transcribed spacer, 45S ribosomal RNA gene, 5' external transcribed spacer, 18S ribosomal RNA gene, internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871520.1 Length: 81206
+Range 1: 5419 to 5468
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5468  GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  5419
+
+
+
+
+Range 2: 51079 to 51123
+
+Score:84.2 bits(45), Expect:9e-13, 
+Identities:45/45(100%),  Gaps:0/45(0%), Strand: Plus/Minus
+
+Query  6      GAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  50
+              |||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  51123  GAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  51079
+
+
+
+
+>Mus musculus clone BAC 6_3 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ858940.1 Length: 39588
+Range 1: 5414 to 5463
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5463  GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  5414
+
+
+
+
+>Mus musculus clone BAC 14_1 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871511.1 Length: 45805
+Range 1: 5417 to 5466
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5466  GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  5417
+
+
+
+
+>Mus musculus clone BAC 46_2 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871525.1 Length: 57210
+Range 1: 5417 to 5466
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5466  GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  5417
+
+
+
+
+>Mus musculus clone BAC 8_3b 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ858938.1 Length: 40742
+Range 1: 5413 to 5462
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5462  GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  5413
+
+
+
+
+>Mus musculus clone BAC 8_3a 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ858937.1 Length: 40742
+Range 1: 5413 to 5462
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5462  GTCGGGAGCGAGAGCGCCAGCTATCCTGAGGGAAACTTCGGAGGGAACCA  5413
+
+
+
+
+
+Query #11: seq_11 Query ID: lcl|Query_1694704 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 4738       XR_015647735.1   
+PREDICTED: Theropithecus gelada 28S ribosomal RNA...              Theropithecu... gelada          9565       93.5   93.5  100%  1e-15 100.00 4811       XR_015256386.1   
+PREDICTED: Myodes glareolus 28S ribosomal RNA (LOC148117073),...  Myodes glare... Bank vole       447135     93.5   93.5  100%  1e-15 100.00 4567       XR_015737205.1   
+PREDICTED: Theropithecus gelada 28S ribosomal RNA...              Theropithecu... gelada          9565       93.5   93.5  100%  1e-15 100.00 4814       XR_015256688.1   
+PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA      Mus caroli      Ryukyu mouse    10089      93.5   93.5  100%  1e-15 100.00 4745       XR_015046481.1   
+PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA...        Ictidomys tr... thirteen-lin... 43179      93.5   93.5  100%  1e-15 100.00 4741       XR_013432577.1   
+PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142823650... Pelodiscus s... Chinese soft... 13735      93.5   93.5  100%  1e-15 100.00 3888       XR_012898816.1   
+PREDICTED: Numenius arquata 28S ribosomal RNA (LOC141477857),...  Numenius arq... Eurasian curlew 31919      93.5   93.5  100%  1e-15 100.00 4214       XR_012463787.1   
+PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330),... Castor canad... American beaver 51338      93.5   93.5  100%  1e-15 100.00 5056       XR_012444941.1   
+PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA   Vicugna pacos   alpaca          30538      93.5   93.5  100%  1e-15 100.00 5183       XR_012067983.1   
+
+
+Alignments:
+
+>PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568), rRNA
+Sequence ID: XR_015647735.1 Length: 4738
+Range 1: 2635 to 2684
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2684  CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  2635
+
+
+
+
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147585874), rRNA
+Sequence ID: XR_015256386.1 Length: 4811
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147585262), rRNA
+Sequence ID: XR_015256506.1 Length: 4811 
+Range 1: 2680 to 2729
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2729  CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  2680
+
+
+
+
+>PREDICTED: Myodes glareolus 28S ribosomal RNA (LOC148117073), rRNA
+Sequence ID: XR_015737205.1 Length: 4567
+Range 1: 2493 to 2542
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2542  CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  2493
+
+
+
+
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147584974), rRNA
+Sequence ID: XR_015256688.1 Length: 4814
+Range 1: 2682 to 2731
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2731  CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  2682
+
+
+
+
+>PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA
+Sequence ID: XR_015046481.1 Length: 4745
+Range 1: 2588 to 2637
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2637  CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  2588
+
+
+
+
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372617), rRNA
+Sequence ID: XR_013432577.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372618), rRNA
+Sequence ID: XR_013432578.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372619), rRNA
+Sequence ID: XR_013432579.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144373794), rRNA
+Sequence ID: XR_013433352.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374292), rRNA
+Sequence ID: XR_013433744.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374294), rRNA
+Sequence ID: XR_013433746.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374295), rRNA
+Sequence ID: XR_013433747.1 Length: 4741 
+Range 1: 2560 to 2609
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2609  CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  2560
+
+
+
+
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142823650), rRNA
+Sequence ID: XR_012898816.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142823940), rRNA
+Sequence ID: XR_012898999.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142824377), rRNA
+Sequence ID: XR_012899276.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142824896), rRNA
+Sequence ID: XR_012899444.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142824897), rRNA
+Sequence ID: XR_012899445.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142825042), rRNA
+Sequence ID: XR_012899574.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142825394), rRNA
+Sequence ID: XR_012899791.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142825395), rRNA
+Sequence ID: XR_012899792.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142825505), rRNA
+Sequence ID: XR_012899898.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142825507), rRNA
+Sequence ID: XR_012899900.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142825508), rRNA
+Sequence ID: XR_012899901.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142825786), rRNA
+Sequence ID: XR_012900139.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142825787), rRNA
+Sequence ID: XR_012900140.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142826015), rRNA
+Sequence ID: XR_012900307.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142826016), rRNA
+Sequence ID: XR_012900308.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142826341), rRNA
+Sequence ID: XR_012900499.1 Length: 3888
+>PREDICTED: Pelodiscus sinensis 28S ribosomal RNA (LOC142826342), rRNA
+Sequence ID: XR_012900500.1 Length: 3888 
+Range 1: 2275 to 2324
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2324  CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  2275
+
+
+
+
+>PREDICTED: Numenius arquata 28S ribosomal RNA (LOC141477857), rRNA
+Sequence ID: XR_012463787.1 Length: 4214
+Range 1: 2340 to 2389
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2389  CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  2340
+
+
+
+
+>PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330), rRNA
+Sequence ID: XR_012444941.1 Length: 5056
+Range 1: 2830 to 2879
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2879  CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  2830
+
+
+
+
+>PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA
+Sequence ID: XR_012067983.1 Length: 5183
+Range 1: 2862 to 2911
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2911  CCCGAAGTTACGGATCCGGCTTGCCGACTTCCCTTACCTACATTGTTCCA  2862
+
+
+
+
+
+Query #12: seq_12 Query ID: lcl|Query_1694705 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+Diaporthe negative-stranded RNA virus 1 isolate SO4 9A, comple... Diaporthe ne... NA              3035782    76.8   76.8  100%  1e-10 94.12  9372       OQ808567.1       
+Severe acute respiratory syndrome coronavirus 2 genome assembl... Severe acute... NA              2697049    76.8   153   100%  1e-10 94.00  30423      OV196275.1       
+Polyclinum aurantium genome assembly, organelle: mitochondrion    Polyclinum a... NA              201966     73.1   146   100%  2e-09 92.31  12137      OZ487467.1       
+Severe acute respiratory syndrome coronavirus 2 genome assembl... Severe acute... NA              2697049    71.3   71.3  100%  7e-09 92.16  29832      OY716713.1       
+Cecropia pachystachya isolate W55 18S small subunit ribosomal...  Cecropia pac... NA              1472306    71.3   213   100%  7e-09 92.00  5780       OM892756.1       
+Severe acute respiratory syndrome coronavirus 2 genome assembl... Severe acute... NA              2697049    71.3   138   100%  7e-09 92.31  30208      OV197187.1       
+Severe acute respiratory syndrome coronavirus 2 genome assembl... Severe acute... NA              2697049    71.3   71.3  100%  7e-09 92.16  29836      OY648812.1       
+Severe acute respiratory syndrome coronavirus 2 genome assembl... Severe acute... NA              2697049    71.3   71.3  100%  7e-09 92.00  30102      OV197136.1       
+Severe acute respiratory syndrome coronavirus 2 genome assembl... Severe acute... NA              2697049    71.3   71.3  100%  7e-09 92.16  29828      OY649758.1       
+Severe acute respiratory syndrome coronavirus 2 genome assembl... Severe acute... NA              2697049    71.3   71.3  100%  7e-09 92.16  30117      OV195597.1       
+
+
+Alignments:
+
+>Diaporthe negative-stranded RNA virus 1 isolate SO4 9A, complete genome
+Sequence ID: OQ808567.1 Length: 9372
+Range 1: 9306 to 9355
+
+Score:76.8 bits(41), Expect:1e-10, 
+Identities:48/51(94%),  Gaps:2/51(3%), Strand: Plus/Plus
+
+Query  1     ATCGGAAGAGCACACGTCTGAACTCCAGTCACATT-ACTCGATCTCGTATG  50
+             |||||||||||||||||||||||||||||||| || ||| |||||||||||
+Sbjct  9306  ATCGGAAGAGCACACGTCTGAACTCCAGTCACCTTCACT-GATCTCGTATG  9355
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 genome assembly, chromosome: 1
+Sequence ID: OV196275.1 Length: 30423
+Range 1: 145 to 194
+
+Score:76.8 bits(41), Expect:1e-10, 
+Identities:47/50(94%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTACTCGATCTCGTATG  50
+            |||||||||||||||||||||||||||||||||| || | ||||||||||
+Sbjct  194  ATCGGAAGAGCACACGTCTGAACTCCAGTCACATAACGCCATCTCGTATG  145
+
+
+
+
+Range 2: 30219 to 30268
+
+Score:76.8 bits(41), Expect:1e-10, 
+Identities:47/50(94%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1      ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTACTCGATCTCGTATG  50
+              |||||||||||||||||||||||||||||||||| || | ||||||||||
+Sbjct  30268  ATCGGAAGAGCACACGTCTGAACTCCAGTCACATAACGCCATCTCGTATG  30219
+
+
+
+
+>Polyclinum aurantium genome assembly, organelle: mitochondrion
+Sequence ID: OZ487467.1 Length: 12137
+Range 1: 15 to 66
+
+Score:73.1 bits(39), Expect:2e-09, 
+Identities:48/52(92%),  Gaps:2/52(3%), Strand: Plus/Minus
+
+Query  1   ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTA-CTCG-ATCTCGTATG  50
+           |||||||||||||||||||||||||||||||| ||| || | ||||||||||
+Sbjct  66  ATCGGAAGAGCACACGTCTGAACTCCAGTCACCTTATCTAGCATCTCGTATG  15
+
+
+
+
+Range 2: 12073 to 12124
+
+Score:73.1 bits(39), Expect:2e-09, 
+Identities:48/52(92%),  Gaps:2/52(3%), Strand: Plus/Plus
+
+Query  1      ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTA-CTCG-ATCTCGTATG  50
+              |||||||||||||||||||||||||||||||| ||| || | ||||||||||
+Sbjct  12073  ATCGGAAGAGCACACGTCTGAACTCCAGTCACCTTATCTAGCATCTCGTATG  12124
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 genome assembly, complete genome: monopartite
+Sequence ID: OY716713.1 Length: 29832
+Range 1: 11639 to 11688
+
+Score:71.3 bits(38), Expect:7e-09, 
+Identities:47/51(92%),  Gaps:2/51(3%), Strand: Plus/Plus
+
+Query  1      ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTA-CTCGATCTCGTATG  50
+              |||||||||||||||||||||||||||||||| ||  ||| ||||||||||
+Sbjct  11639  ATCGGAAGAGCACACGTCTGAACTCCAGTCACGTTTGCTC-ATCTCGTATG  11688
+
+
+
+
+>Cecropia pachystachya isolate W55 18S small subunit ribosomal RNA gene, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, and internal transcribed spacer 2, complete sequence; and 26S large subunit ribosomal RNA gene, partial sequence
+Sequence ID: OM892756.1 Length: 5780
+Range 1: 2936 to 2985
+
+Score:71.3 bits(38), Expect:7e-09, 
+Identities:46/50(92%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTACTCGATCTCGTATG  50
+             ||||||||||||||||||||||||||||||||  ||| | ||||||||||
+Sbjct  2936  ATCGGAAGAGCACACGTCTGAACTCCAGTCACTCTACGCAATCTCGTATG  2985
+
+
+
+
+Range 2: 3010 to 3059
+
+Score:71.3 bits(38), Expect:7e-09, 
+Identities:46/50(92%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTACTCGATCTCGTATG  50
+             ||||||||||||||||||||||||||||||||  ||| | ||||||||||
+Sbjct  3059  ATCGGAAGAGCACACGTCTGAACTCCAGTCACTCTACGCAATCTCGTATG  3010
+
+
+
+
+Range 3: 5676 to 5725
+
+Score:71.3 bits(38), Expect:7e-09, 
+Identities:46/50(92%),  Gaps:0/50(0%), Strand: Plus/Plus
+
+Query  1     ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTACTCGATCTCGTATG  50
+             ||||||||||||||||||||||||||||||||  ||| | ||||||||||
+Sbjct  5676  ATCGGAAGAGCACACGTCTGAACTCCAGTCACTCTACGCAATCTCGTATG  5725
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 genome assembly, chromosome: 1
+Sequence ID: OV197187.1 Length: 30208
+Range 1: 170 to 219
+
+Score:71.3 bits(38), Expect:7e-09, 
+Identities:48/52(92%),  Gaps:4/52(7%), Strand: Plus/Minus
+
+Query  1    ATCGGAAGAGCACACGTCTGAACTCCAGTCACAT-T-ACTCGATCTCGTATG  50
+            |||||||||||||||||||||||||||||||||| | || | ||||||||||
+Sbjct  219  ATCGGAAGAGCACACGTCTGAACTCCAGTCACATCTGAC-C-ATCTCGTATG  170
+
+
+
+
+Range 2: 83 to 132
+
+Score:67.6 bits(36), Expect:9e-08, 
+Identities:44/50(88%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTACTCGATCTCGTATG  50
+            |||||||||||||||||||||||||||||||| |    | ||||||||||
+Sbjct  132  ATCGGAAGAGCACACGTCTGAACTCCAGTCACWTCWSWCCATCTCGTATG  83
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 genome assembly, complete genome: monopartite
+Sequence ID: OY648812.1 Length: 29836
+Range 1: 2230 to 2279
+
+Score:71.3 bits(38), Expect:7e-09, 
+Identities:47/51(92%),  Gaps:2/51(3%), Strand: Plus/Plus
+
+Query  1     ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTACTCGA-TCTCGTATG  50
+             |||||||||||||||||||||||||||||||| || ||| | |||||||||
+Sbjct  2230  ATCGGAAGAGCACACGTCTGAACTCCAGTCACTTT-CTCTAATCTCGTATG  2279
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 genome assembly, chromosome: 1
+Sequence ID: OV197136.1 Length: 30102
+Range 1: 65 to 114
+
+Score:71.3 bits(38), Expect:7e-09, 
+Identities:46/50(92%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTACTCGATCTCGTATG  50
+            |||||||||||||||||||||||||||||||| | | || ||||||||||
+Sbjct  114  ATCGGAAGAGCACACGTCTGAACTCCAGTCACGTCAGTCAATCTCGTATG  65
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 genome assembly, complete genome: monopartite
+Sequence ID: OY649758.1 Length: 29828
+Range 1: 2216 to 2265
+
+Score:71.3 bits(38), Expect:7e-09, 
+Identities:47/51(92%),  Gaps:2/51(3%), Strand: Plus/Plus
+
+Query  1     ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTACTC-GATCTCGTATG  50
+             |||||||||||||||||||||||||||||||| |||  | |||||||||||
+Sbjct  2216  ATCGGAAGAGCACACGTCTGAACTCCAGTCAC-TTAAGCAGATCTCGTATG  2265
+
+
+
+
+>Severe acute respiratory syndrome coronavirus 2 genome assembly, chromosome: 1
+Sequence ID: OV195597.1 Length: 30117
+Range 1: 69 to 118
+
+Score:71.3 bits(38), Expect:7e-09, 
+Identities:47/51(92%),  Gaps:2/51(3%), Strand: Plus/Minus
+
+Query  1    ATCGGAAGAGCACACGTCTGAACTCCAGTCACATTACTCGA-TCTCGTATG  50
+            |||||||||||||||||||||||||||||||| | || ||| |||||||||
+Sbjct  118  ATCGGAAGAGCACACGTCTGAACTCCAGTCACGTAAC-CGAATCTCGTATG  69
+
+
+
+
+
+Query #13: seq_13 Query ID: lcl|Query_1694706 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rhinolophus sinicus 18S ribosomal RNA (LOC141569071... Rhinolophus ... Chinese rufo... 89399      93.5   93.5  100%  1e-15 100.00 1858       XR_012492466.2   
+PREDICTED: Theropithecus gelada 18S ribosomal RNA...              Theropithecu... gelada          9565       93.5   93.5  100%  1e-15 100.00 1866       XR_015256609.1   
+PREDICTED: Mus caroli 18S ribosomal RNA (LOC146999704), rRNA      Mus caroli      Ryukyu mouse    10089      93.5   93.5  100%  1e-15 100.00 1878       XR_015046438.1   
+PREDICTED: Triturus cristatus 18S ribosomal RNA (LOC146870273)... Triturus cri... warty newt      8323       93.5   93.5  100%  1e-15 100.00 1817       XR_014960152.1   
+PREDICTED: Lissotriton helveticus 18S ribosomal RNA...            Lissotriton ... palmate newt    256425     93.5   93.5  100%  1e-15 100.00 1819       XR_013599261.1   
+PREDICTED: Lissotriton vulgaris 18S ribosomal RNA...              Lissotriton ... common newt     8324       93.5   93.5  100%  1e-15 100.00 1830       XR_015299605.1   
+PREDICTED: Callospermophilus lateralis 18S ribosomal RNA...       Callospermop... golden-mantl... 76772      93.5   93.5  100%  1e-15 100.00 1869       XR_013155082.1   
+PREDICTED: Rattus norvegicus 18S ribosomal RNA (LOC147997519),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 1863       XR_015647792.1   
+PREDICTED: Microtus pennsylvanicus 18S ribosomal RNA...           Microtus pen... meadow vole     10058      93.5   93.5  100%  1e-15 100.00 1869       XR_012911941.1   
+PREDICTED: Microtus pennsylvanicus 18S ribosomal RNA...           Microtus pen... meadow vole     10058      93.5   93.5  100%  1e-15 100.00 1869       XR_012907358.1   
+
+
+Alignments:
+
+>PREDICTED: Rhinolophus sinicus 18S ribosomal RNA (LOC141569071), rRNA
+Sequence ID: XR_012492466.2 Length: 1858
+Range 1: 1638 to 1687
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1687  GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  1638
+
+
+
+
+>PREDICTED: Theropithecus gelada 18S ribosomal RNA (LOC147585061), rRNA
+Sequence ID: XR_015256609.1 Length: 1866
+Range 1: 1644 to 1693
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1693  GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  1644
+
+
+
+
+>PREDICTED: Mus caroli 18S ribosomal RNA (LOC146999704), rRNA
+Sequence ID: XR_015046438.1 Length: 1878
+Range 1: 1656 to 1705
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1705  GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  1656
+
+
+
+
+>PREDICTED: Triturus cristatus 18S ribosomal RNA (LOC146870273), rRNA
+Sequence ID: XR_014960152.1 Length: 1817
+Range 1: 1596 to 1645
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1645  GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  1596
+
+
+
+
+>PREDICTED: Lissotriton helveticus 18S ribosomal RNA (LOC144771319), rRNA
+Sequence ID: XR_013599261.1 Length: 1819
+Range 1: 1598 to 1647
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1647  GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  1598
+
+
+
+
+>PREDICTED: Lissotriton vulgaris 18S ribosomal RNA (LOC147698592), rRNA
+Sequence ID: XR_015299605.1 Length: 1830
+Range 1: 1598 to 1647
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1647  GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  1598
+
+
+
+
+>PREDICTED: Callospermophilus lateralis 18S ribosomal RNA (LOC143640699), rRNA
+Sequence ID: XR_013155082.1 Length: 1869
+Range 1: 1647 to 1696
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1696  GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  1647
+
+
+
+
+>PREDICTED: Rattus norvegicus 18S ribosomal RNA (LOC147997519), rRNA
+Sequence ID: XR_015647792.1 Length: 1863
+Range 1: 1641 to 1690
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1690  GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  1641
+
+
+
+
+>PREDICTED: Microtus pennsylvanicus 18S ribosomal RNA (LOC142858050), rRNA
+Sequence ID: XR_012911941.1 Length: 1869
+Range 1: 1647 to 1696
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1696  GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  1647
+
+
+
+
+>PREDICTED: Microtus pennsylvanicus 18S ribosomal RNA (LOC142833221), rRNA
+Sequence ID: XR_012907358.1 Length: 1869
+>PREDICTED: Microtus pennsylvanicus 18S ribosomal RNA (LOC142833222), rRNA
+Sequence ID: XR_012907359.1 Length: 1869 
+Range 1: 1647 to 1696
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1696  GTACAAAGGGCAGGGACTTAATCAACGCAAGCTTATGACCCGCACTTACT  1647
+
+
+
+
+
+Query #14: seq_14 Query ID: lcl|Query_1694707 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Lissotriton helveticus 28S ribosomal RNA...            Lissotriton ... palmate newt    256425     93.5   93.5  100%  1e-15 100.00 3835       XR_013602209.1   
+PREDICTED: Centroberyx gerrardi 28S ribosomal RNA...              Centroberyx ... bight redfish   166262     93.5   93.5  100%  1e-15 100.00 3926       XR_013507061.1   
+PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA...        Ictidomys tr... thirteen-lin... 43179      93.5   93.5  100%  1e-15 100.00 4741       XR_013432577.1   
+PREDICTED: Paramormyrops kingsleyae 28S ribosomal RNA...          Paramormyrop... NA              1676925    93.5   93.5  100%  1e-15 100.00 4036       XR_011987472.1   
+PREDICTED: Eucyclogobius newberryi 28S ribosomal RNA...           Eucyclogobiu... tidewater goby  166745     93.5   93.5  100%  1e-15 100.00 3926       XR_011928701.1   
+PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998985)... Anas platyrh... mallard         8839       93.5   93.5  100%  1e-15 100.00 4027       XR_011803932.1   
+PREDICTED: Erythrolamprus reginae 28S ribosomal RNA...            Erythrolampr... royal ground... 121349     93.5   93.5  100%  1e-15 100.00 3969       XR_011560139.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4915       XR_011501418.1   
+PREDICTED: Dipodomys merriami 28S ribosomal RNA (LOC138820191)... Dipodomys me... Merriam's ka... 94247      93.5   93.5  100%  1e-15 100.00 4911       XR_011369777.1   
+PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146345958... Heloderma su... Gila monster    8554       93.5   93.5  100%  1e-15 100.00 3907       XR_014791369.1   
+
+
+Alignments:
+
+>PREDICTED: Lissotriton helveticus 28S ribosomal RNA (LOC144786431), rRNA
+Sequence ID: XR_013602209.1 Length: 3835
+Range 1: 355 to 404
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  404  CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  355
+
+
+
+
+>PREDICTED: Centroberyx gerrardi 28S ribosomal RNA (LOC144542065), rRNA
+Sequence ID: XR_013507061.1 Length: 3926
+Range 1: 355 to 404
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  404  CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  355
+
+
+
+
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372617), rRNA
+Sequence ID: XR_013432577.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372618), rRNA
+Sequence ID: XR_013432578.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372619), rRNA
+Sequence ID: XR_013432579.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144373794), rRNA
+Sequence ID: XR_013433352.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374292), rRNA
+Sequence ID: XR_013433744.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374294), rRNA
+Sequence ID: XR_013433746.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374295), rRNA
+Sequence ID: XR_013433747.1 Length: 4741 
+Range 1: 358 to 407
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  407  CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  358
+
+
+
+
+>PREDICTED: Paramormyrops kingsleyae 28S ribosomal RNA (LOC140585516), rRNA
+Sequence ID: XR_011987472.1 Length: 4036
+Range 1: 356 to 405
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  405  CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  356
+
+
+
+
+>PREDICTED: Eucyclogobius newberryi 28S ribosomal RNA (LOC140372608), rRNA
+Sequence ID: XR_011928701.1 Length: 3926
+Range 1: 355 to 404
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  404  CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  355
+
+
+
+
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998985), rRNA
+Sequence ID: XR_011803932.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998986), rRNA
+Sequence ID: XR_011803933.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998987), rRNA
+Sequence ID: XR_011803934.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998988), rRNA
+Sequence ID: XR_011803935.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998989), rRNA
+Sequence ID: XR_011803936.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998991), rRNA
+Sequence ID: XR_011803938.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC139998992), rRNA
+Sequence ID: XR_011803939.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140000094), rRNA
+Sequence ID: XR_011805382.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140000096), rRNA
+Sequence ID: XR_011805384.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140000097), rRNA
+Sequence ID: XR_011805385.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140000098), rRNA
+Sequence ID: XR_011805386.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140000099), rRNA
+Sequence ID: XR_011805387.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001043), rRNA
+Sequence ID: XR_011806216.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC119714765), rRNA
+Sequence ID: XR_011806356.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001282), rRNA
+Sequence ID: XR_011806357.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001283), rRNA
+Sequence ID: XR_011806358.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001284), rRNA
+Sequence ID: XR_011806359.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001285), rRNA
+Sequence ID: XR_011806360.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001286), rRNA
+Sequence ID: XR_011806361.1 Length: 4027
+>PREDICTED: Anas platyrhynchos 28S ribosomal RNA (LOC140001288), rRNA
+Sequence ID: XR_011806363.1 Length: 4027 
+Range 1: 359 to 408
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  408  CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  359
+
+
+
+
+>PREDICTED: Erythrolamprus reginae 28S ribosomal RNA (LOC139173709), rRNA
+Sequence ID: XR_011560139.1 Length: 3969
+Range 1: 360 to 409
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  409  CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  360
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA
+Sequence ID: XR_011501418.1 Length: 4915
+Range 1: 358 to 407
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  407  CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  358
+
+
+
+
+>PREDICTED: Dipodomys merriami 28S ribosomal RNA (LOC138820191), rRNA
+Sequence ID: XR_011369777.1 Length: 4911
+Range 1: 358 to 407
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  407  CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  358
+
+
+
+
+>PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146345958), rRNA
+Sequence ID: XR_014791369.1 Length: 3907
+>PREDICTED: Heloderma suspectum 28S ribosomal RNA (LOC146346279), rRNA
+Sequence ID: XR_014791370.1 Length: 3907 
+Range 1: 360 to 409
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  409  CTTGAACTCTCTCTTCAAAGTTCTTTTCAACTTTCCCTTACGGTACTTGT  360
+
+
+
+
+
+Query #15: seq_15 Query ID: lcl|Query_1694708 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 4738       XR_015647735.1   
+PREDICTED: Theropithecus gelada 28S ribosomal RNA...              Theropithecu... gelada          9565       93.5   93.5  100%  1e-15 100.00 4811       XR_015256386.1   
+PREDICTED: Myodes glareolus 28S ribosomal RNA (LOC148117073),...  Myodes glare... Bank vole       447135     93.5   93.5  100%  1e-15 100.00 4567       XR_015737205.1   
+PREDICTED: Theropithecus gelada 28S ribosomal RNA...              Theropithecu... gelada          9565       93.5   93.5  100%  1e-15 100.00 4814       XR_015256688.1   
+PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA      Mus caroli      Ryukyu mouse    10089      93.5   93.5  100%  1e-15 100.00 4745       XR_015046481.1   
+PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA...        Ictidomys tr... thirteen-lin... 43179      93.5   93.5  100%  1e-15 100.00 4741       XR_013432577.1   
+PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330),... Castor canad... American beaver 51338      93.5   93.5  100%  1e-15 100.00 5056       XR_012444941.1   
+PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA   Vicugna pacos   alpaca          30538      93.5   93.5  100%  1e-15 100.00 5183       XR_012067983.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4915       XR_011501418.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139043400), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4936       XR_011500492.1   
+
+
+Alignments:
+
+>PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568), rRNA
+Sequence ID: XR_015647735.1 Length: 4738
+Range 1: 2213 to 2262
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2262  CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  2213
+
+
+
+
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147585874), rRNA
+Sequence ID: XR_015256386.1 Length: 4811
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147585262), rRNA
+Sequence ID: XR_015256506.1 Length: 4811 
+Range 1: 2259 to 2308
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2308  CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  2259
+
+
+
+
+>PREDICTED: Myodes glareolus 28S ribosomal RNA (LOC148117073), rRNA
+Sequence ID: XR_015737205.1 Length: 4567
+Range 1: 2071 to 2120
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2120  CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  2071
+
+
+
+
+>PREDICTED: Theropithecus gelada 28S ribosomal RNA (LOC147584974), rRNA
+Sequence ID: XR_015256688.1 Length: 4814
+Range 1: 2261 to 2310
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2310  CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  2261
+
+
+
+
+>PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA
+Sequence ID: XR_015046481.1 Length: 4745
+Range 1: 2167 to 2216
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2216  CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  2167
+
+
+
+
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372617), rRNA
+Sequence ID: XR_013432577.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372618), rRNA
+Sequence ID: XR_013432578.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372619), rRNA
+Sequence ID: XR_013432579.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144373794), rRNA
+Sequence ID: XR_013433352.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374292), rRNA
+Sequence ID: XR_013433744.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374294), rRNA
+Sequence ID: XR_013433746.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374295), rRNA
+Sequence ID: XR_013433747.1 Length: 4741 
+Range 1: 2138 to 2187
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2187  CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  2138
+
+
+
+
+>PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330), rRNA
+Sequence ID: XR_012444941.1 Length: 5056
+Range 1: 2409 to 2458
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2458  CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  2409
+
+
+
+
+>PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA
+Sequence ID: XR_012067983.1 Length: 5183
+Range 1: 2441 to 2490
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2490  CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  2441
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA
+Sequence ID: XR_011501418.1 Length: 4915
+Range 1: 2290 to 2339
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2339  CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  2290
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139043400), rRNA
+Sequence ID: XR_011500492.1 Length: 4936
+Range 1: 2292 to 2341
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2341  CCCATCTCTCAGGACCGACTGACCCATGTTCAACTGCTGTTCACATGGAA  2292
+
+
+
+
+
+Query #16: seq_16 Query ID: lcl|Query_1694709 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 4738       XR_015647735.1   
+PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA...        Ictidomys tr... thirteen-lin... 43179      93.5   93.5  100%  1e-15 100.00 4741       XR_013432577.1   
+PREDICTED: Petromyzon marinus 28S ribosomal RNA (LOC142920064)... Petromyzon m... sea lamprey     7757       93.5   93.5  100%  1e-15 100.00 3889       XR_012938646.1   
+PREDICTED: Paramormyrops kingsleyae 28S ribosomal RNA...          Paramormyrop... NA              1676925    93.5   93.5  100%  1e-15 100.00 4036       XR_011987472.1   
+PREDICTED: Eucyclogobius newberryi 28S ribosomal RNA...           Eucyclogobiu... tidewater goby  166745     93.5   93.5  100%  1e-15 100.00 3926       XR_011928701.1   
+PREDICTED: Trachinotus anak 28S ribosomal RNA (LOC139617199),...  Trachinotus ... oyster pompano  443729     93.5   93.5  100%  1e-15 100.00 3924       XR_011688829.1   
+PREDICTED: Enoplosus armatus 28S ribosomal RNA (LOC139289684),... Enoplosus ar... NA              215367     93.5   93.5  100%  1e-15 100.00 3940       XR_011597479.1   
+PREDICTED: Nothobranchius furzeri 28S ribosomal RNA...            Nothobranchi... turquoise ki... 105023     93.5   93.5  100%  1e-15 100.00 4018       XR_011517440.1   
+PREDICTED: Nothobranchius furzeri 28S ribosomal RNA...            Nothobranchi... turquoise ki... 105023     93.5   93.5  100%  1e-15 100.00 4016       XR_011518819.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4915       XR_011501418.1   
+
+
+Alignments:
+
+>PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568), rRNA
+Sequence ID: XR_015647735.1 Length: 4738
+Range 1: 2158 to 2207
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2207  CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  2158
+
+
+
+
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372617), rRNA
+Sequence ID: XR_013432577.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372618), rRNA
+Sequence ID: XR_013432578.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372619), rRNA
+Sequence ID: XR_013432579.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144373794), rRNA
+Sequence ID: XR_013433352.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374292), rRNA
+Sequence ID: XR_013433744.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374294), rRNA
+Sequence ID: XR_013433746.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374295), rRNA
+Sequence ID: XR_013433747.1 Length: 4741 
+Range 1: 2083 to 2132
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2132  CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  2083
+
+
+
+
+>PREDICTED: Petromyzon marinus 28S ribosomal RNA (LOC142920064), rRNA
+Sequence ID: XR_012938646.1 Length: 3889
+Range 1: 1813 to 1862
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1862  CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  1813
+
+
+
+
+>PREDICTED: Paramormyrops kingsleyae 28S ribosomal RNA (LOC140585516), rRNA
+Sequence ID: XR_011987472.1 Length: 4036
+Range 1: 1802 to 1851
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1851  CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  1802
+
+
+
+
+>PREDICTED: Eucyclogobius newberryi 28S ribosomal RNA (LOC140372608), rRNA
+Sequence ID: XR_011928701.1 Length: 3926
+Range 1: 1724 to 1773
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1773  CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  1724
+
+
+
+
+>PREDICTED: Trachinotus anak 28S ribosomal RNA (LOC139617199), rRNA
+Sequence ID: XR_011688829.1 Length: 3924
+Range 1: 1718 to 1767
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1767  CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  1718
+
+
+
+
+>PREDICTED: Enoplosus armatus 28S ribosomal RNA (LOC139289684), rRNA
+Sequence ID: XR_011597479.1 Length: 3940
+Range 1: 1726 to 1775
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1775  CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  1726
+
+
+
+
+>PREDICTED: Nothobranchius furzeri 28S ribosomal RNA (LOC139064371), rRNA
+Sequence ID: XR_011517440.1 Length: 4018
+Range 1: 1782 to 1831
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1831  CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  1782
+
+
+
+
+>PREDICTED: Nothobranchius furzeri 28S ribosomal RNA (LOC139065851), rRNA
+Sequence ID: XR_011518819.1 Length: 4016
+Range 1: 1781 to 1830
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1830  CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  1781
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA
+Sequence ID: XR_011501418.1 Length: 4915
+Range 1: 2235 to 2284
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  2284  CTCCACTTCGGCCTTCAAAGTTCTCGTTTGAATATTTGCTACTACCACCA  2235
+
+
+
+
+
+Query #17: seq_17 Query ID: lcl|Query_1694710 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Apodemus sylvaticus 5'-aminolevulinate synthase 2...   Apodemus syl... European woo... 10129      93.5   93.5  100%  1e-15 100.00 1995       XM_052171451.1   
+PREDICTED: Apodemus sylvaticus 5'-aminolevulinate synthase 2...   Apodemus syl... European woo... 10129      93.5   93.5  100%  1e-15 100.00 2040       XM_052171449.1   
+Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2)... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 1822       NM_001409475.1   
+Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2)... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 1704       NM_001409477.1   
+Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2)... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 1984       NM_001409472.1   
+Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2)... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 1945       NM_009653.4      
+Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2)... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 1749       NM_001409476.1   
+Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2)... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 1894       NM_001409473.1   
+Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2)... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 1900       NM_001102446.2   
+Mus musculus aminolevulinic acid synthase 2, erythroid, mRNA...   Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 1865       BC150870.1       
+
+
+Alignments:
+
+>PREDICTED: Apodemus sylvaticus 5'-aminolevulinate synthase 2 (Alas2), transcript variant X3, mRNA
+Sequence ID: XM_052171451.1 Length: 1995
+Range 1: 979 to 1028
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1028  GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  979
+
+
+
+
+>PREDICTED: Apodemus sylvaticus 5'-aminolevulinate synthase 2 (Alas2), transcript variant X1, mRNA
+Sequence ID: XM_052171449.1 Length: 2040
+Range 1: 1024 to 1073
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1073  GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  1024
+
+
+
+
+>Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2), transcript variant 6, mRNA; nuclear gene for mitochondrial product
+Sequence ID: NM_001409475.1 Length: 1822
+Range 1: 806 to 855
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  855  GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  806
+
+
+
+
+>Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2), transcript variant 8, mRNA; nuclear gene for mitochondrial product
+Sequence ID: NM_001409477.1 Length: 1704
+Range 1: 688 to 737
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  737  GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  688
+
+
+
+
+>Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2), transcript variant 3, mRNA; nuclear gene for mitochondrial product
+Sequence ID: NM_001409472.1 Length: 1984
+Range 1: 968 to 1017
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1017  GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  968
+
+
+
+
+>Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2), transcript variant 1, mRNA; nuclear gene for mitochondrial product
+Sequence ID: NM_009653.4 Length: 1945
+Range 1: 929 to 978
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  978  GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  929
+
+
+
+
+>Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2), transcript variant 7, mRNA; nuclear gene for mitochondrial product
+Sequence ID: NM_001409476.1 Length: 1749
+Range 1: 733 to 782
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  782  GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  733
+
+
+
+
+>Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2), transcript variant 4, mRNA; nuclear gene for mitochondrial product
+Sequence ID: NM_001409473.1 Length: 1894
+Range 1: 929 to 978
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  978  GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  929
+
+
+
+
+>Mus musculus aminolevulinic acid synthase 2, erythroid (Alas2), transcript variant 2, mRNA; nuclear gene for mitochondrial product
+Sequence ID: NM_001102446.2 Length: 1900
+Range 1: 884 to 933
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  933  GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  884
+
+
+
+
+>Mus musculus aminolevulinic acid synthase 2, erythroid, mRNA (cDNA clone MGC:183781 IMAGE:9087781), complete cds
+Sequence ID: BC150870.1 Length: 1865
+Range 1: 906 to 955
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1    GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  50
+            ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  955  GCCTGGGTCATTGTGTCTGAAGACAAACTTGGCTGCACCACTGTTGCGAA  906
+
+
+
+
+
+Query #18: seq_18 Query ID: lcl|Query_1694711 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 4738       XR_015647735.1   
+PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA      Mus caroli      Ryukyu mouse    10089      93.5   93.5  100%  1e-15 100.00 4745       XR_015046481.1   
+PREDICTED: Lichenostomus cassidix midline 1 (MID1), transcript... Lichenostomu... helmeted hon... 1497555    93.5   93.5  100%  1e-15 100.00 6120       XM_085052300.1   
+PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA...        Ictidomys tr... thirteen-lin... 43179      93.5   93.5  100%  1e-15 100.00 4741       XR_013432577.1   
+PREDICTED: Numenius arquata 28S ribosomal RNA (LOC141477857),...  Numenius arq... Eurasian curlew 31919      93.5   93.5  100%  1e-15 100.00 4214       XR_012463787.1   
+PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330),... Castor canad... American beaver 51338      93.5   93.5  100%  1e-15 100.00 5056       XR_012444941.1   
+PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA   Vicugna pacos   alpaca          30538      93.5   93.5  100%  1e-15 100.00 5183       XR_012067983.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4915       XR_011501418.1   
+PREDICTED: Equus asinus 28S ribosomal RNA (LOC139043400), rRNA    Equus asinus    donkey          9793       93.5   93.5  100%  1e-15 100.00 4936       XR_011500492.1   
+PREDICTED: Dipodomys merriami 28S ribosomal RNA (LOC138820191)... Dipodomys me... Merriam's ka... 94247      93.5   93.5  100%  1e-15 100.00 4911       XR_011369777.1   
+
+
+Alignments:
+
+>PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568), rRNA
+Sequence ID: XR_015647735.1 Length: 4738
+Range 1: 3498 to 3547
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3547  GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  3498
+
+
+
+
+>PREDICTED: Mus caroli 28S ribosomal RNA (LOC146999618), rRNA
+Sequence ID: XR_015046481.1 Length: 4745
+Range 1: 3505 to 3554
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3554  GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  3505
+
+
+
+
+>PREDICTED: Lichenostomus cassidix midline 1 (MID1), transcript variant X6, mRNA
+Sequence ID: XM_085052300.1 Length: 6120
+Range 1: 4865 to 4914
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  4914  GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  4865
+
+
+
+
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372617), rRNA
+Sequence ID: XR_013432577.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372618), rRNA
+Sequence ID: XR_013432578.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372619), rRNA
+Sequence ID: XR_013432579.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144373794), rRNA
+Sequence ID: XR_013433352.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374292), rRNA
+Sequence ID: XR_013433744.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374294), rRNA
+Sequence ID: XR_013433746.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374295), rRNA
+Sequence ID: XR_013433747.1 Length: 4741 
+Range 1: 3514 to 3563
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3563  GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  3514
+
+
+
+
+>PREDICTED: Numenius arquata 28S ribosomal RNA (LOC141477857), rRNA
+Sequence ID: XR_012463787.1 Length: 4214
+Range 1: 3066 to 3115
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3115  GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  3066
+
+
+
+
+>PREDICTED: Castor canadensis 28S ribosomal RNA (LOC141420330), rRNA
+Sequence ID: XR_012444941.1 Length: 5056
+Range 1: 3770 to 3819
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3819  GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  3770
+
+
+
+
+>PREDICTED: Vicugna pacos 28S ribosomal RNA (LOC140692412), rRNA
+Sequence ID: XR_012067983.1 Length: 5183
+Range 1: 3925 to 3974
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3974  GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  3925
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139044464), rRNA
+Sequence ID: XR_011501418.1 Length: 4915
+Range 1: 3653 to 3702
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3702  GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  3653
+
+
+
+
+>PREDICTED: Equus asinus 28S ribosomal RNA (LOC139043400), rRNA
+Sequence ID: XR_011500492.1 Length: 4936
+Range 1: 3675 to 3724
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3724  GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  3675
+
+
+
+
+>PREDICTED: Dipodomys merriami 28S ribosomal RNA (LOC138820191), rRNA
+Sequence ID: XR_011369777.1 Length: 4911
+Range 1: 3659 to 3708
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  3708  GCTGTGGTTTCGCTGGATAGTAGGTAGGGACAGTGGGAATCTCGTTCATC  3659
+
+
+
+
+
+Query #19: seq_19 Query ID: lcl|Query_1694712 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+Chain A2, 28S ribosomal RNA                                       Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 3615       9QQP_A2          
+Chain A2, 28S ribosomal RNA                                       Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 3615       9QOH_A2          
+Mus musculus clone BAC MEF_1 45S ribosomal RNA and 18S ribosom... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 39594      OQ915117.1       
+Mus musculus clone BAC 46_1b 45S ribosomal RNA and 18S ribosom... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 45805      OQ871524.1       
+Mus musculus clone BAC 39_1c 45S ribosomal RNA and 18S ribosom... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 45671      OQ871523.1       
+Chain L5, 28S ribosomal RNA                                       Heterocephal... naked mole-rat  10181      93.5   93.5  100%  1e-15 100.00 4731       9T5C_L5          
+Mus musculus clone BAC 21_1 45S ribosomal RNA and 18S ribosoma... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 40981      OQ871516.1       
+Mus musculus clone BAC 6_3 45S ribosomal RNA and 18S ribosomal... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 39588      OQ858940.1       
+Mus musculus clone BAC 14_1 45S ribosomal RNA and 18S ribosoma... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 45805      OQ871511.1       
+Mus musculus clone BAC 46_2 45S ribosomal RNA and 18S ribosoma... Mus musculus    house mouse     10090      93.5   93.5  100%  1e-15 100.00 57210      OQ871525.1       
+
+
+Alignments:
+
+>Chain A2, 28S ribosomal RNA
+Sequence ID: 9QQP_A2 Length: 3615
+>Chain A2, 28S ribosomal RNA
+Sequence ID: 9QSA_A2 Length: 3615
+>Chain A2, 28S ribosomal RNA
+Sequence ID: 9QWT_A2 Length: 3615 
+Range 1: 1546 to 1595
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1595  GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  1546
+
+
+
+
+>Chain A2, 28S ribosomal RNA
+Sequence ID: 9QOH_A2 Length: 3615
+>Chain A2, 28S ribosomal RNA
+Sequence ID: 9QQL_A2 Length: 3615
+>Chain A2, 28S ribosomal RNA
+Sequence ID: 9QZP_A2 Length: 3615 
+Range 1: 1546 to 1595
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1595  GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  1546
+
+
+
+
+>Mus musculus clone BAC MEF_1 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ915117.1 Length: 39594
+Range 1: 5799 to 5848
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5848  GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  5799
+
+
+
+
+>Mus musculus clone BAC 46_1b 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871524.1 Length: 45805
+Range 1: 5802 to 5851
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5851  GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  5802
+
+
+
+
+>Mus musculus clone BAC 39_1c 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871523.1 Length: 45671
+Range 1: 5803 to 5852
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5852  GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  5803
+
+
+
+
+>Chain L5, 28S ribosomal RNA
+Sequence ID: 9T5C_L5 Length: 4731
+Range 1: 1855 to 1904
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1904  GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  1855
+
+
+
+
+>Mus musculus clone BAC 21_1 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871516.1 Length: 40981
+Range 1: 5811 to 5860
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5860  GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  5811
+
+
+
+
+>Mus musculus clone BAC 6_3 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ858940.1 Length: 39588
+Range 1: 5799 to 5848
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5848  GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  5799
+
+
+
+
+>Mus musculus clone BAC 14_1 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871511.1 Length: 45805
+Range 1: 5802 to 5851
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5851  GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  5802
+
+
+
+
+>Mus musculus clone BAC 46_2 45S ribosomal RNA and 18S ribosomal RNA genes, partial sequence; internal transcribed spacer 1, 5.8S ribosomal RNA gene, internal transcribed spacer 2, 28S ribosomal RNA gene, 3' and 5' external transcribed spacers, complete sequence; and 18S ribosomal RNA gene, partial sequence
+Sequence ID: OQ871525.1 Length: 57210
+Range 1: 5802 to 5851
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  5851  GTTCCGTTCCGACTGCCGGCGACGGCCGGGTATGGGCCCGACGCTCCAGC  5802
+
+
+
+
+
+Query #20: seq_20 Query ID: lcl|Query_1694713 Length: 50
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568),... Rattus norve... Norway rat      10116      93.5   93.5  100%  1e-15 100.00 4738       XR_015647735.1   
+PREDICTED: Mchenga conophoros 28S ribosomal RNA (LOC146561576)... Mchenga cono... NA              35575      93.5   93.5  100%  1e-15 100.00 3538       XR_014888125.1   
+PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA...        Ictidomys tr... thirteen-lin... 43179      93.5   93.5  100%  1e-15 100.00 4741       XR_013432577.1   
+PREDICTED: Maylandia zebra 28S ribosomal RNA (LOC143416275), rRNA Maylandia zebra zebra mbuna     106582     93.5   93.5  100%  1e-15 100.00 3928       XR_013096642.1   
+PREDICTED: Petromyzon marinus 28S ribosomal RNA (LOC142920064)... Petromyzon m... sea lamprey     7757       93.5   93.5  100%  1e-15 100.00 3889       XR_012938646.1   
+PREDICTED: Phyllobates terribilis 28S ribosomal RNA...            Phyllobates ... NA              111132     93.5   93.5  100%  1e-15 100.00 4340       XR_012311288.1   
+PREDICTED: Paramormyrops kingsleyae 28S ribosomal RNA...          Paramormyrop... NA              1676925    93.5   93.5  100%  1e-15 100.00 4036       XR_011987472.1   
+PREDICTED: Eucyclogobius newberryi 28S ribosomal RNA...           Eucyclogobiu... tidewater goby  166745     93.5   93.5  100%  1e-15 100.00 3926       XR_011928701.1   
+PREDICTED: Trachinotus anak 28S ribosomal RNA (LOC139617199),...  Trachinotus ... oyster pompano  443729     93.5   93.5  100%  1e-15 100.00 3924       XR_011688829.1   
+PREDICTED: Enoplosus armatus 28S ribosomal RNA (LOC139289684),... Enoplosus ar... NA              215367     93.5   93.5  100%  1e-15 100.00 3940       XR_011597479.1   
+
+
+Alignments:
+
+>PREDICTED: Rattus norvegicus 28S ribosomal RNA (LOC147997568), rRNA
+Sequence ID: XR_015647735.1 Length: 4738
+Range 1: 1616 to 1665
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1665  CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  1616
+
+
+
+
+>PREDICTED: Mchenga conophoros 28S ribosomal RNA (LOC146561576), rRNA
+Sequence ID: XR_014888125.1 Length: 3538
+Range 1: 1283 to 1332
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1332  CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  1283
+
+
+
+
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372617), rRNA
+Sequence ID: XR_013432577.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372618), rRNA
+Sequence ID: XR_013432578.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144372619), rRNA
+Sequence ID: XR_013432579.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144373794), rRNA
+Sequence ID: XR_013433352.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374292), rRNA
+Sequence ID: XR_013433744.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374294), rRNA
+Sequence ID: XR_013433746.1 Length: 4741
+>PREDICTED: Ictidomys tridecemlineatus 28S ribosomal RNA (LOC144374295), rRNA
+Sequence ID: XR_013433747.1 Length: 4741 
+Range 1: 1616 to 1665
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1665  CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  1616
+
+
+
+
+>PREDICTED: Maylandia zebra 28S ribosomal RNA (LOC143416275), rRNA
+Sequence ID: XR_013096642.1 Length: 3928
+>PREDICTED: Maylandia zebra 28S ribosomal RNA (LOC143416276), rRNA
+Sequence ID: XR_013096643.1 Length: 3928 
+Range 1: 1283 to 1332
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1332  CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  1283
+
+
+
+
+>PREDICTED: Petromyzon marinus 28S ribosomal RNA (LOC142920064), rRNA
+Sequence ID: XR_012938646.1 Length: 3889
+Range 1: 1369 to 1418
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1418  CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  1369
+
+
+
+
+>PREDICTED: Phyllobates terribilis 28S ribosomal RNA (LOC141248012), rRNA
+Sequence ID: XR_012311288.1 Length: 4340
+Range 1: 1530 to 1579
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1579  CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  1530
+
+
+
+
+>PREDICTED: Paramormyrops kingsleyae 28S ribosomal RNA (LOC140585516), rRNA
+Sequence ID: XR_011987472.1 Length: 4036
+Range 1: 1357 to 1406
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1406  CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  1357
+
+
+
+
+>PREDICTED: Eucyclogobius newberryi 28S ribosomal RNA (LOC140372608), rRNA
+Sequence ID: XR_011928701.1 Length: 3926
+Range 1: 1281 to 1330
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1330  CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  1281
+
+
+
+
+>PREDICTED: Trachinotus anak 28S ribosomal RNA (LOC139617199), rRNA
+Sequence ID: XR_011688829.1 Length: 3924
+Range 1: 1275 to 1324
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1324  CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  1275
+
+
+
+
+>PREDICTED: Enoplosus armatus 28S ribosomal RNA (LOC139289684), rRNA
+Sequence ID: XR_011597479.1 Length: 3940
+Range 1: 1283 to 1332
+
+Score:93.5 bits(50), Expect:1e-15, 
+Identities:50/50(100%),  Gaps:0/50(0%), Strand: Plus/Minus
+
+Query  1     CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  50
+             ||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1332  CCCATTTAAAGTTTGAGAATAGGTTGAGATCGTTTCGGCCCCAAGACCTC  1283
+
+
+
+
+
+
+
+		
+
+
