@@ -7,6 +7,18 @@
 
 # set working directory to source file location
 
+# create folders if they are not yet present
+folders <- c("Input", "Output", "Figures")
+
+for (folder in folders) {
+  if (!dir.exists(folder)) {
+    dir.create(folder)
+    message("Created folder: ", folder)
+  }
+}
+
+
+# analysis
 library(tidyverse)
 library(dplyr)
 library(magrittr)
@@ -123,3 +135,6 @@ res_list <- list(
 )
 
 saveRDS(res_list, file = "Output/deseq2_res_list.rds")
+
+
+

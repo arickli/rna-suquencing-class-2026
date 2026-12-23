@@ -1,6 +1,20 @@
 
 # set working directory to source file location
 
+# create folders if they are not yet present
+folders <- c("Input", "Output", "Figures")
+
+for (folder in folders) {
+  if (!dir.exists(folder)) {
+    dir.create(folder)
+    message("Created folder: ", folder)
+  }
+}
+
+
+library(DESeq2)
+
+
 # load dds obj
 dds <- readRDS("Output/dds.rds")
 
