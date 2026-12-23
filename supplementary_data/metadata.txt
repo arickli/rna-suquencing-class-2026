@@ -1,0 +1,16 @@
+Sample	Group	Sample_ID
+SRR7821949	Blood_WT_Case	Blood_WT_Case_1
+SRR7821950	Blood_WT_Case	Blood_WT_Case_2
+SRR7821951	Blood_WT_Case	Blood_WT_Case_3
+SRR7821952	Blood_WT_Case	Blood_WT_Case_4
+SRR7821953	Blood_WT_Case	Blood_WT_Case_5
+SRR7821968	Blood_WT_Control	Blood_WT_Control_1
+SRR7821969	Blood_WT_Control	Blood_WT_Control_2
+SRR7821970	Blood_WT_Control	Blood_WT_Control_3
+SRR7821954	Blood_DKO_Case	Blood_DKO_Case_1
+SRR7821955	Blood_DKO_Case	Blood_DKO_Case_2
+SRR7821956	Blood_DKO_Case	Blood_DKO_Case_3
+SRR7821957	Blood_DKO_Case	Blood_DKO_Case_4
+SRR7821971	Blood_DKO_Control	Blood_DKO_Control_1
+SRR7821972	Blood_DKO_Control	Blood_DKO_Control_2
+SRR7821973	Blood_DKO_Control	Blood_DKO_Control_3
