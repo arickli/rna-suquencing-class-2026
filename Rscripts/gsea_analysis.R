@@ -12,115 +12,7 @@ for (folder in folders) {
 }
 
 
-library(ggplot2)
-library(enrichit)
-library(org.Mm.eg.db)
-library(DESeq2)
-library(dplyr)
-library(GO.db)
-library(tidyr)
-
-# Load the previous results list
-dds <- readRDS("Output/dds.rds")
-res_list <- readRDS("Output/deseq2_res_list.rds")
-ego_results <- readRDS("Output/ego_results_BP.rds")
-
-# Restore individual variables
-res_wt_case_vs_ctrl        <- res_list$wt_case_vs_ctrl
-res_dko_case_vs_ctrl       <- res_list$dko_case_vs_ctrl
-res_dko_case_vs_wt_case    <- res_list$dko_case_vs_wt_case
-res_dko_control_vs_wt_ctrl <- res_list$dko_control_vs_wt_ctrl
-res_interaction            <- res_list$res_interaction
-
-
-
-# 1. Build GO Biological Process gene sets (named list: term -> Ensembl IDs), once
-go_df <- AnnotationDbi::select(
-  org.Mm.eg.db,
-  keys    = keys(org.Mm.eg.db, keytype = "ENSEMBL"),
-  columns = c("GOALL", "ONTOLOGYALL"),
-  keytype = "ENSEMBL"
-)
-
-go_bp <- unique(go_df[go_df$ONTOLOGYALL == "BP" & !is.na(go_df$GOALL),
-                      c("GOALL", "ENSEMBL")])
-
-gene_sets_bp <- split(go_bp$ENSEMBL, go_bp$GOALL)
-
-# 2. Helper: build a ranked named vector from a DESeq2 result
-get_ranked_stat <- function(res_obj) {
-  res_df <- as.data.frame(res_obj)
-  ranked <- res_df$stat
-  names(ranked) <- sub("\\..*$", "", rownames(res_df))
-  ranked <- ranked[!is.na(ranked) & !is.na(names(ranked))]
-  ranked <- ranked[!duplicated(names(ranked))]
-  sort(ranked, decreasing = TRUE)
-}
-
-# 3. Run enrichit::gsea() for every comparison
-gsea_results <- lapply(names(res_list), function(nm) {
-  message("Running GSEA: ", nm)
-  gsea(
-    geneList  = get_ranked_stat(res_list[[nm]]),
-    gene_sets = gene_sets_bp,
-    minGSSize = 10,
-    maxGSSize = 500,
-    method    = "multilevel",
-    seed      = 42
-  )
-})
-names(gsea_results) <- names(res_list)
-
-# 4. Save and inspect
-saveRDS(gsea_results, "Output/gsea_results_enrichit.rds")
-
-
-
-
-
-
-# GSEA analysis
-gsea_results <- readRDS("Output/gsea_results_enrichit.rds")
-
-
-res_tbl <- as.data.frame(gsea_results$res_interaction)
-colnames(res_tbl)
-res_tbl$padj <- p.adjust(res_tbl$pvalue, method = "BH")
-res_tbl$Description <- unname(Term(res_tbl$ID))
-
-sig <- res_tbl %>%
-  filter(padj < 0.05)
-
-up_terms   <- sig %>% filter(NES > 0) %>% arrange(desc(NES))  # higher in DKO Case
-down_terms <- sig %>% filter(NES < 0) %>% arrange(NES)        # lower in DKO Case
-
-head(up_terms[,   c("Description", "NES", "padj", "setSize")], 15)
-head(down_terms[, c("Description", "NES", "padj", "setSize")], 15)
-
-top <- bind_rows(
-  up_terms   %>% slice_head(n = 10),
-  down_terms %>% slice_head(n = 10)
-)
-
-ggplot(top, aes(x = NES, y = reorder(Description, NES), fill = NES > 0)) +
-  geom_col() +
-  scale_fill_manual(values = c("TRUE" = "firebrick", "FALSE" = "steelblue"),
-                    labels = c("Down", "Up"), name = "Direction") +
-  labs(x = "NES", y = NULL, title = "Top GSEA terms") +
-  theme_minimal()
-
-
-
-
-
-
-
-
-
 # gseGO
-
-
-
 library(clusterProfiler)
 library(enrichplot)
 library(org.Mm.eg.db)
@@ -161,36 +53,77 @@ gse <- readRDS("Output/gse_gseGO_res_interaction_gseGO.rds")
 gsea_dir <- file.path("Figures", "GSEA")
 if (!dir.exists(gsea_dir)) dir.create(gsea_dir, recursive = TRUE)
 
-save_fig <- function(plot_obj, filename, width = 8, height = 6) {
-  ggsave(file.path(gsea_dir, filename), plot = plot_obj,
-         width = width, height = height, units = "in", dpi = 300, bg = "white")
-}
 
-# 3. gseaplot2(): all terms overlaid (first 5 by rank is shown by default to keep it readable)
-p2 <- gseaplot2(gse, geneSetID = seq_len(min(5, nrow(gse@result))),
-                pvalue_table = TRUE,
-                title = "GSEA: enriched GO BP terms (interaction)")
-save_fig(p2, "gseaplot2_all_terms.png", width = 10, height = 7)
+# create a ridge plot of the top ten Enriched GO terms
+top10_nes <- gse@result |>
+  arrange(desc(abs(NES))) |>
+  slice_head(n = 10) |>
+  pull(NES)
 
-# 4. gseaplot() and gsearank(): one plot per term, all terms in gse@result
-for (i in seq_len(nrow(gse@result))) {
-  term <- gse@result$Description[i]
-  safe <- gsub("[^A-Za-z0-9]+", "_", term)
-  
-  p1 <- gseaplot(gse, geneSetID = i, title = term)
-  save_fig(p1, paste0("gseaplot_", i, "_", safe, ".png"))
-  
-  p4 <- gsearank(gse, geneSetID = i, title = term)
-  save_fig(p4, paste0("gsearank_", i, "_", safe, ".png"))
-}
+p3 <- ridgeplot(gse, showCategory = 10, fill = "NES") +
+  scale_fill_gradient(low = "#08306b", high = "#c6dbef",
+                      limits = range(top10_nes),
+                      name = "NES") +
+  labs(x = "Ranking statistic (DESeq2 Wald statistic, (DKO Case − DKO Control) − (WT Case − WT Control))",
+       title = "Ridgeplot: GSEA core genes (top 10 by |NES|)") +
+  theme(axis.text.y = element_text(size = 9))
 
-# 5. ridgeplot(): core-gene ranking distributions
-p3 <- ridgeplot(gse, showCategory = 20) +
-  labs(x = "Ranking statistic (DESeq2 Wald stat, interaction)",
-       title = "Ridgeplot: GSEA core genes") +
-  theme(axis.text.y = element_text(size = 7))
-save_fig(p3, "ridgeplot_GSEA_20.png", width = 10, height = max(6, 20 * 0.4))
+p3
+
+ggsave("Figures/GSEA/ridgeplot_GSEA_10.png", plot = p3,
+       width = 10, height = max(6, 8 * 0.4), units = "in", dpi = 300, bg = "white")
 
 
 
+# create a gseaplot2 plot of the top ten Enriched GO terms
+# supplementary data
 
+p_all <- gseaplot2(gse, geneSetID = top10$ID,
+                   pvalue_table = TRUE,
+                   title = "GSEA: top 10 GO BP terms by |NES| (interaction)")
+
+ggsave(filename = "Figures/GSEA/gseaplot2_top10_all_terms.png",
+       plot = p_all, width = 12, height = 12, dpi = 300, bg = "white")
+
+
+
+
+# create a gseaplot2 plot for each category in the top 10 GO terms
+# supplementary data
+
+# Interferon: type I and type II
+ifn_ids <- top10$ID[grepl("interferon", top10$Description)]
+
+p_ifn <- gseaplot2(gse, geneSetID = ifn_ids, pvalue_table = TRUE,
+                   title = "GSEA: interferon response terms (interaction)")
+
+ggsave(filename = "Figures/GSEA/gseaplot2_interferon.png",
+       plot = p_ifn, width = 12, height = 9, dpi = 300, bg = "white")
+
+# Antigen processing and presentation
+antigen_ids <- top10$ID[grepl("antigen processing", top10$Description)]
+
+p_antigen <- gseaplot2(gse, geneSetID = antigen_ids, pvalue_table = TRUE,
+                       title = "GSEA: antigen processing and presentation terms (interaction)")
+
+ggsave(filename = "Figures/GSEA/gseaplot2_antigen.png",
+       plot = p_antigen, width = 12, height = 9, dpi = 300, bg = "white")
+
+# Mitochondrial translation
+mito_ids <- top10$ID[grepl("mitochondrial translation", top10$Description)]
+
+p_mito <- gseaplot2(gse, geneSetID = mito_ids, pvalue_table = TRUE,
+                    title = "GSEA: mitochondrial translation (interaction)")
+
+ggsave(filename = "Figures/GSEA/gseaplot2_mitochondrial.png",
+       plot = p_mito, width = 12, height = 9, dpi = 300, bg = "white")
+
+# Ribosomal: ribosome biogenesis and ribonucleoprotein complex biogenesis
+ribo_ids <- top10$ID[grepl("ribosome biogenesis|ribonucleoprotein complex biogenesis",
+                           top10$Description)]
+
+p_ribo <- gseaplot2(gse, geneSetID = ribo_ids, pvalue_table = TRUE,
+                    title = "GSEA: ribosomal biogenesis terms (interaction)")
+
+ggsave(filename = "Figures/GSEA/gseaplot2_ribosomal.png",
+       plot = p_ribo, width = 12, height = 9, dpi = 300, bg = "white")

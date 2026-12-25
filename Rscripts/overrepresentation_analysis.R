@@ -350,3 +350,83 @@ write.table(bridge_genes, "Output/cnetplot_selected_bridge_genes.tsv",
             sep = "\t", quote = FALSE, row.names = FALSE)
 
 
+
+
+
+
+library(readr)
+library(ggtext)
+
+defence_genes <- c(
+  "Nos2", "Gbp2", "Gbp2b", "Gbp3", "Gbp5",
+  "Gbp6", "Gbp7", "Gbp8", "Igtp", "Irgm1", "Irgm2"
+)
+
+plot_df <- bridge_genes %>%
+  select(gene, log2FC) %>%
+  mutate(
+    highlight = ifelse(
+      gene %in% defence_genes,
+      "Defence genes",
+      "Other genes"
+    ),
+    gene = reorder(gene, log2FC)
+  )
+
+plot_df <- plot_df %>%
+  mutate(
+    gene_label = ifelse(
+      highlight == "Defence genes",
+      paste0(
+        "<span style='color:#E67E22; font-weight:bold;'>",
+        gene,
+        "</span>"
+      ),
+      as.character(gene)
+    )
+  )
+
+p_bridge <- ggplot(
+  plot_df,
+  aes(x = log2FC, y = gene, fill = highlight)
+) +
+  geom_col(width = 0.75) +
+  geom_vline(
+    xintercept = 0,
+    color = "black",
+    linewidth = 0.4
+  ) +
+  scale_fill_manual(
+    values = c(
+      "Defence genes" = "#E67E22",
+      "Other genes" = "grey75"
+    )
+  ) +
+  scale_y_discrete(
+    labels = setNames(plot_df$gene_label, plot_df$gene)
+  ) +
+  labs(
+    title = "Expression changes of selected bridge genes",
+    x = "log2 fold change",
+    y = NULL,
+    fill = NULL
+  ) +
+  theme_classic(base_size = 11) +
+  theme(
+    axis.text.y = ggtext::element_markdown(size = 7),
+    axis.text.x = element_text(size = 9),
+    plot.title = element_text(
+      hjust = 0.5,
+      face = "bold"
+    ),
+    legend.position = "top"
+  )
+
+ggsave(
+  "Figures/bridge_genes_log2FC_highlighted.png",
+  p_bridge,
+  width = 6,
+  height = 12,
+  dpi = 300,
+  bg = "white"
+)
