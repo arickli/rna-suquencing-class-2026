@@ -1,0 +1,66 @@
+> sessionInfo()
+R version 4.6.2 (2026-10-29 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=German_Switzerland.utf8  LC_CTYPE=German_Switzerland.utf8   
+[3] LC_MONETARY=German_Switzerland.utf8 LC_NUMERIC=C                       
+[5] LC_TIME=German_Switzerland.utf8    
+
+time zone: Europe/Zurich
+tzcode source: internal
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] RColorBrewer_1.1-3          pheatmap_1.0.13             DESeq2_1.53.7              
+ [4] SummarizedExperiment_1.44.0 MatrixGenerics_1.26.0       matrixStats_1.5.0          
+ [7] GenomicRanges_1.66.0        Seqinfo_1.4.0               magrittr_2.0.5             
+[10] ggtext_0.2.0                DOSE_4.8.0                  ggridges_0.5.7             
+[13] enrichplot_2.0.0            org.Mm.eg.db_3.24.6         AnnotationDbi_1.76.1       
+[16] IRanges_2.47.5              S4Vectors_0.51.10           Biobase_2.73.2             
+[19] BiocGenerics_0.60.0         generics_0.1.4              clusterProfiler_4.22.1     
+[22] patchwork_1.3.2             ggrepel_0.9.8               lubridate_1.9.5            
+[25] forcats_1.0.1               stringr_1.6.0               dplyr_1.2.1                
+[28] purrr_1.2.2                 readr_2.2.0                 tidyr_1.3.2                
+[31] tibble_3.3.1                ggplot2_4.0.4               tidyverse_2.0.0            
+
+loaded via a namespace (and not attached):
+ [1] rstudioapi_0.19.0       jsonlite_2.0.0          tidydr_0.0.7           
+ [4] ggtangle_0.1.6          farver_2.1.2            fs_2.1.0               
+ [7] vctrs_0.7.3             memoise_2.0.1           ggtree_4.4.0           
+[10] htmltools_0.5.9         S4Arrays_1.13.3         BiocBaseUtils_1.16.0   
+[13] SparseArray_1.13.5      gridGraphics_0.5-1      htmlwidgets_1.6.4      
+[16] plyr_1.8.9              httr2_1.3.0             cachem_1.1.0           
+[19] igraph_2.3.4            lifecycle_1.0.5         pkgconfig_2.0.3        
+[22] Matrix_1.7-6            R6_2.6.1                fastmap_1.2.0          
+[25] gson_0.2.2              digest_0.6.39           treelayout_0.1.1       
+[28] aplot_0.3.2             ggnewscale_0.5.2        aisdk_1.4.12           
+[31] RSQLite_3.54.1          timechange_0.4.0        httr_1.4.9             
+[34] polyclip_1.10-7         abind_1.4-8             compiler_4.6.2         
+[37] bit64_4.8.6             fontquiver_0.2.1        withr_3.0.3            
+[40] S7_0.2.2                BiocParallel_1.47.0     DBI_1.4.0              
+[43] ggforce_0.6.0           MASS_7.3-66             DelayedArray_0.40.0    
+[46] tools_4.6.2             otel_0.3.0              ape_5.8-1              
+[49] scatterpie_0.2.6        glue_1.8.1              callr_3.8.0            
+[52] nlme_3.1-171            GOSemSim_2.40.0         gridtext_0.1.6         
+[55] grid_4.6.2              cluster_2.1.8.3         reshape2_1.4.5         
+[58] gtable_0.3.6            tzdb_0.5.0              hms_1.1.4              
+[61] xml2_1.6.0              XVector_0.53.0          pillar_1.11.1          
+[64] yulab.utils_0.2.7       splines_4.6.2           tweenr_2.0.3           
+[67] treeio_1.38.0           lattice_0.23-1          bit_4.6.0              
+[70] tidyselect_1.2.1        fontLiberation_0.1.0    GO.db_3.24.0           
+[73] locfit_1.5-9.12         Biostrings_2.82.0       fontBitstreamVera_0.1.1
+[76] stringi_1.8.9           lazyeval_0.2.3          ggfun_0.2.2            
+[79] yaml_2.3.12             codetools_0.2-20        gdtools_0.6.0          
+[82] qvalue_2.46.0           ggplotify_0.1.4         cli_3.6.6              
+[85] systemfonts_1.3.5       processx_3.10.0         Rcpp_1.1.2             
+[88] png_0.1-9               parallel_4.6.2          blob_1.3.0             
+[91] tidytree_0.5.0          ggiraph_0.9.8           enrichit_0.2.7         
+[94] scales_1.4.0            crayon_1.5.3            rlang_1.3.0            
+[97] KEGGREST_1.54.0 

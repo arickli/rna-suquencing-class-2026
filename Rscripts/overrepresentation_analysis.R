@@ -52,7 +52,7 @@ get_de_genes <- function(res_obj, padj_cutoff = 0.05) {
   unique(sub("\\..*$", "", de_ids))
 }
 
-# 3. Run enrichGO for all 6 comparisons
+# 3. Run enrichGO for all comparisons (here its only one but the function was first designed to run for multiple contrast)
 ego_results <- lapply(res_list, function(res_obj) {
   de_genes <- get_de_genes(res_obj, padj_cutoff = 0.05)
   
@@ -245,7 +245,7 @@ down_ids <- unique(sig$ensembl[sig$log2FoldChange < 0])
 # Background: all genes that were tested
 universe <- unique(res_df$ensembl[!is.na(res_df$pvalue)])
 
-library(clusterProfiler)
+
 ck <- compareCluster(
   geneClusters  = list(Up = up_ids, Down = down_ids),
   fun           = "enrichGO",

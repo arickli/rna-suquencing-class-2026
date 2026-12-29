@@ -1,0 +1,140 @@
+# ==========================================================
+# Figures:
+#   1. Volcano plot (interaction term) with bridge and defence genes labelled
+
+# Run from the project folder that contains Input/, Output/ and Figures/.
+# Requires the objects written by the DE, ORA and GSEA scripts.
+# ==========================================================
+
+library(tidyverse)
+library(ggrepel)
+library(patchwork)
+library(clusterProfiler)
+library(org.Mm.eg.db)
+
+dir.create("Figures", showWarnings = FALSE)
+
+# ---- Load saved objects ----
+res_list        <- readRDS("Output/deseq2_res_list.rds")
+res_interaction <- res_list$res_interaction
+ego             <- readRDS("Output/ego_results_BP.rds")$res_interaction
+gse             <- readRDS("Output/gse_gseGO_res_interaction_gseGO.rds")
+
+defence_genes <- c("Nos2", "Gbp2", "Gbp2b", "Gbp3", "Gbp5", "Gbp6", "Gbp7",
+                   "Gbp8", "Igtp", "Irgm1", "Irgm2")
+
+defence_genes <- c(
+  "Nos2",
+  # Guanylate-binding proteins (GBPs)
+  "Gbp1", "Gbp2", "Gbp2b", "Gbp3", "Gbp4", "Gbp5",
+  "Gbp6", "Gbp7", "Gbp8", "Gbp9", "Gbp10", "Gbp11",
+  # Immunity-related GTPases (IRGs)
+  "Igtp", "Irgm1", "Irgm2", "Irgm3",
+  "Irgm4", "Irgm5", "Irgm6", "Irgm7",
+  "Irga6", "Irga8", "Irga9", "Irga10",
+  "Irgb6", "Irgb10", "Irgb3", "Irgb2",
+  "Irgc1"
+)
+
+
+# Convert Ensembl IDs to gene symbols
+gene_annotation <- AnnotationDbi::select(
+  org.Mm.eg.db,
+  keys = unique(sub("\\..*$", "", rownames(res_interaction))),
+  keytype = "ENSEMBL",
+  columns = "SYMBOL"
+) |>
+  filter(!is.na(SYMBOL)) |>
+  distinct(ENSEMBL, .keep_all = TRUE)
+
+volcano_df <- as.data.frame(res_interaction) |>
+  rownames_to_column("ensembl_version") |>
+  filter(!is.na(padj), !is.na(log2FoldChange)) |>
+  mutate(ensembl = sub("\\..*$", "", ensembl_version)) |>
+  left_join(gene_annotation, by = c("ensembl" = "ENSEMBL")) |>
+  rename(symbol = SYMBOL)
+
+volcano_df <- volcano_df |>
+  mutate(
+    neg_log10_padj = -log10(pmax(padj, .Machine$double.xmin)),
+    status = case_when(
+      padj < 0.05 & log2FoldChange >=  1 ~ "Up",
+      padj < 0.05 & log2FoldChange <= -1 ~ "Down",
+      TRUE                               ~ "NS"
+    ),
+    status = factor(status, levels = c("NS", "Down", "Up")),
+    is_defence = symbol %in% defence_genes
+  )
+
+# Report any defence genes that are missing from the plotted data
+missing_defence <- setdiff(defence_genes, volcano_df$symbol)
+if (length(missing_defence) > 0) {
+  message("Defence genes not found in the data: ",
+          paste(missing_defence, collapse = ", "))
+}
+
+defence_df <- filter(volcano_df, is_defence)
+
+print(filter(volcano_df, symbol %in% defence_genes) |>
+        select(symbol, log2FoldChange, padj, status))
+
+set.seed(1)  # fixes label placement so the figure is reproducible
+
+p_volcano_ud <- ggplot(volcano_df, aes(x = log2FoldChange, y = neg_log10_padj)) +
+  geom_point(aes(colour = status), size = 1.3, alpha = 0.65) +
+  
+  # All defence genes: black rings, regardless of significance
+  geom_point(
+    data = defence_df,
+    colour = "black",
+    shape = 21,
+    fill = NA,
+    size = 3.2,
+    stroke = 1.1
+  ) +
+  
+  geom_vline(xintercept = c(-1, 1), linetype = "dashed", colour = "grey40") +
+  geom_hline(yintercept = -log10(0.05), linetype = "dashed", colour = "grey40") +
+  
+  # Label all defence genes, including non-significant ones
+  geom_text_repel(
+    data = defence_df,
+    aes(label = symbol),
+    colour = "black",
+    fontface = "bold",
+    size = 2.9,
+    max.overlaps = Inf,
+    point.padding = 0.2,     # keeps labels clear of the rings
+    box.padding = 0.5,
+    force = 3,               # pushes overlapping labels further apart
+    force_pull = 0.5,
+    segment.colour = "grey15",
+    segment.size = 0.7,
+    min.segment.length = 0
+  ) +
+  
+  scale_colour_manual(
+    values = c(Up = "#d73027", Down = "#4575b4", NS = "grey75"),
+    name = "Regulation"
+  ) +
+  
+  labs(
+    title = "Volcano plot: interaction term",
+    subtitle = "Black rings and labels: all defence genes.",
+    x = expression(log[2] ~ "fold change (DKO Case − DKO Control) − (WT Case − WT Control)"),
+    y = expression(-log[10] ~ "(adjusted p-value)")
+  ) +
+  
+  theme_classic(base_size = 11) +
+  theme(legend.position = "top")
+
+p_volcano_ud
+
+ggsave(
+  "Figures/volcano_defence_labelled_updown.png",
+  p_volcano_ud,
+  width = 8,
+  height = 7,
+  dpi = 300,
+  bg = "white"
+)

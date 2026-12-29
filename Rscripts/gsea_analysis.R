@@ -17,7 +17,7 @@ library(clusterProfiler)
 library(enrichplot)
 library(org.Mm.eg.db)
 library(ggplot2)
-library(ggridges)   # needed for ridgeplot()
+library(ggridges)
 
 # 1. Ranked list from the interaction contrast (same ranking as before)
 res_list        <- readRDS("Output/deseq2_res_list.rds")
@@ -127,3 +127,31 @@ p_ribo <- gseaplot2(gse, geneSetID = ribo_ids, pvalue_table = TRUE,
 
 ggsave(filename = "Figures/GSEA/gseaplot2_ribosomal.png",
        plot = p_ribo, width = 12, height = 9, dpi = 300, bg = "white")
+
+
+
+
+gse@result |>
+  filter(grepl("response to virus", Description)) |>
+  select(Description, NES, p.adjust, setSize, rank)
+
+
+
+
+nrow(gse@result)   # how many significant terms exist in total
+
+gse@result |>
+  arrange(desc(abs(NES))) |>
+  mutate(nes_rank = row_number()) |>
+  select(nes_rank, Description, NES, p.adjust, setSize) |>
+  head(50)
+
+
+
+
+gse@result |>
+  arrange(desc(abs(NES))) |>
+  mutate(nes_rank = row_number()) |>
+  filter(grepl("response to virus|activation of innate immune response",
+               Description)) |>
+  select(nes_rank, Description, NES, p.adjust, setSize)
