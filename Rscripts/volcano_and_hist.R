@@ -1,18 +1,11 @@
-# ==========================================================
-# Figures:
-#   1. Volcano plot (interaction term) with bridge and defence genes labelled
-
-# Run from the project folder that contains Input/, Output/ and Figures/.
-# Requires the objects written by the DE, ORA and GSEA scripts.
-# ==========================================================
-
 library(tidyverse)
 library(ggrepel)
 library(patchwork)
 library(clusterProfiler)
 library(org.Mm.eg.db)
 
-dir.create("Figures", showWarnings = FALSE)
+# load dds obj
+dds <- readRDS("Output/dds.rds")
 
 # ---- Load saved objects ----
 res_list        <- readRDS("Output/deseq2_res_list.rds")
@@ -22,19 +15,6 @@ gse             <- readRDS("Output/gse_gseGO_res_interaction_gseGO.rds")
 
 defence_genes <- c("Nos2", "Gbp2", "Gbp2b", "Gbp3", "Gbp5", "Gbp6", "Gbp7",
                    "Gbp8", "Igtp", "Irgm1", "Irgm2")
-
-defence_genes <- c(
-  "Nos2",
-  # Guanylate-binding proteins (GBPs)
-  "Gbp1", "Gbp2", "Gbp2b", "Gbp3", "Gbp4", "Gbp5",
-  "Gbp6", "Gbp7", "Gbp8", "Gbp9", "Gbp10", "Gbp11",
-  # Immunity-related GTPases (IRGs)
-  "Igtp", "Irgm1", "Irgm2", "Irgm3",
-  "Irgm4", "Irgm5", "Irgm6", "Irgm7",
-  "Irga6", "Irga8", "Irga9", "Irga10",
-  "Irgb6", "Irgb10", "Irgb3", "Irgb2",
-  "Irgc1"
-)
 
 
 # Convert Ensembl IDs to gene symbols
@@ -138,6 +118,7 @@ ggsave(
   dpi = 300,
   bg = "white"
 )
+
 
 
 

@@ -34,7 +34,7 @@ counts <- read.delim(
 metadata <- read.table("Input/metadata.txt", header = TRUE)
 
 # rename the colnames
-counts %<>% select(-c("Chr", "Start", "End", "Strand", "Length", ))
+counts %<>% select(-c("Chr", "Start", "End", "Strand", "Length"))
 colnames(counts) <- sub("\\.sorted\\.bam$", "", basename(colnames(counts)))
 
 metadata$Sample %in% colnames(counts)
@@ -75,7 +75,7 @@ dds <- DESeqDataSetFromMatrix(
   design = ~ Group
 )
 
-# Keep genes with at least 10 counts across at least 3 samples (smallest group size)
+# Keep genes with at least 10 counts
 keep <- rowSums(counts(dds)) >= 10
 dds <- dds[keep, ]
 

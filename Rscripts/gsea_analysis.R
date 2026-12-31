@@ -78,6 +78,11 @@ ggsave("Figures/GSEA/ridgeplot_GSEA_10.png", plot = p3,
 # create a gseaplot2 plot of the top ten Enriched GO terms
 # supplementary data
 
+top10 <- gse@result |>
+  arrange(desc(abs(NES))) |>
+  slice_head(n = 10)
+
+
 p_all <- gseaplot2(gse, geneSetID = top10$ID,
                    pvalue_table = TRUE,
                    title = "GSEA: top 10 GO BP terms by |NES| (interaction)")
