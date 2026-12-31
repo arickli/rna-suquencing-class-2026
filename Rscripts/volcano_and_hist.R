@@ -138,3 +138,109 @@ ggsave(
   dpi = 300,
   bg = "white"
 )
+
+
+
+
+# hist 
+
+library(DESeq2)
+library(AnnotationDbi)
+library(tidyverse)
+library(scales)
+
+genes_of_interest <- c("Irgm1", "Gbp5", "Gbp2", "Gbp2b")
+
+group_levels <- c("Blood_WT_Control", "Blood_WT_Case",
+                  "Blood_DKO_Control", "Blood_DKO_Case")
+
+group_colours <- c(
+  "Blood_WT_Control"  = "#F8A09A",
+  "Blood_WT_Case"     = "#A3C94E",
+  "Blood_DKO_Control" = "#4FD6D6",
+  "Blood_DKO_Case"    = "#D4A0FA"
+)
+
+# 1. Size-factor-normalised counts from the DESeq2 object
+norm_counts <- counts(dds, normalized = TRUE)
+
+# 2. Map Ensembl IDs to gene symbols
+symbols <- mapIds(org.Mm.eg.db,
+                  keys      = rownames(norm_counts),
+                  keytype   = "ENSEMBL",
+                  column    = "SYMBOL",
+                  multiVals = "first")
+
+# 3. Sample-to-group lookup
+sample_info <- tibble(
+  sample = colnames(dds),
+  group  = as.character(dds$Group)
+)
+
+# 4. Long format for the four genes
+plot_df <- as_tibble(norm_counts, rownames = "ensembl") %>%
+  mutate(gene = unname(symbols[ensembl])) %>%
+  dplyr::filter(gene %in% genes_of_interest) %>%
+  dplyr::select(gene, everything(), -ensembl) %>%
+  pivot_longer(-gene, names_to = "sample", values_to = "norm_count") %>%
+  left_join(sample_info, by = "sample") %>%
+  mutate(
+    gene  = factor(gene, levels = genes_of_interest),
+    group = factor(group, levels = group_levels)
+  )
+
+# Sanity checks: every gene should be found, with 15 samples each
+setdiff(genes_of_interest, as.character(plot_df$gene))  # should be character(0)
+table(plot_df$gene)                                     # should be 15 per gene
+
+# 5. Plot
+p <- ggplot(plot_df, aes(x = group, y = norm_count + 1, fill = group)) +
+  geom_boxplot(outlier.shape = NA, colour = "grey20",
+               linewidth = 0.6, width = 0.6) +
+  geom_jitter(width = 0.08, height = 0, size = 3, colour = "black") +
+  facet_wrap(~ gene, scales = "free_y", nrow = 1) +
+  scale_fill_manual(values = group_colours, guide = "none") +
+  scale_y_log10(labels = label_number(accuracy = 1, big.mark = "")) +
+  labs(
+    x        = NULL,
+    y        = "Normalized Counts + 1 (log10 scale)"
+  ) +
+  theme_bw(base_size = 14) +
+  theme(
+    axis.text.x   = element_text(angle = 45, hjust = 1),
+    strip.text    = element_text(size = 14),
+    plot.subtitle = element_text(size = 12),
+    legend.position = "none"
+  )
+
+print(p)
+
+ggsave("Figures/defence_genes_boxplot.png", p, width = 13, height = 6, dpi = 300)
+
+
+
+
+
+# horizontally
+p <- ggplot(plot_df, aes(x = group, y = norm_count + 1, fill = group)) +
+  geom_boxplot(outlier.shape = NA, colour = "grey20",
+               linewidth = 0.6, width = 0.6) +
+  geom_jitter(width = 0.08, height = 0, size = 3, colour = "black") +
+  facet_wrap(~ gene, scales = "free_y", ncol = 1) +
+  scale_fill_manual(values = group_colours, guide = "none") +
+  scale_y_log10(labels = label_number(accuracy = 1, big.mark = "")) +
+  labs(
+    x        = NULL,
+    y        = "Normalized Counts + 1 (log10 scale)"
+  ) +
+  theme_bw(base_size = 14) +
+  theme(
+    axis.text.x     = element_text(angle = 45, hjust = 1),
+    strip.text      = element_text(size = 14),
+    plot.subtitle   = element_text(size = 12),
+    legend.position = "none"
+  )
+
+print(p)
+
+ggsave("Figures/defence_genes_boxplot_horizontal.png", p, width = 5, height = 18, dpi = 300)
