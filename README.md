@@ -4,7 +4,7 @@ This repository contains the scripts, supplementary outputs and documentation fo
 
 ## Experimental design
 
-Fifteen samples were analysed in four groups. Uninfected samples are referred to as *control* and infected samples as *case*.
+Fifteen samples were analysed in four groups. Uninfected samples are referred to as *control* and infected samples as *case*. Sample accessions (SRR IDs) and group assignments are listed in `supplementary_data/metadata.txt`.
 
 | Genotype | Condition | Group name | Samples (n) |
 |----------|-----------|------------|-------------|
@@ -16,59 +16,62 @@ Fifteen samples were analysed in four groups. Uninfected samples are referred to
 ## Repository structure
 
 ```
-rna-sequencing-class-2026
+.
 ├── README.md
-├── Rscripts
-│   ├── PCA.R
-│   ├── count_analysis.R
-│   ├── differential_expression_analysis.R
-│   ├── gsea_analysis.R
-│   ├── overrepresentation_analysis.R
-│   └── volcano_and_hist.R
+├── .gitignore
 ├── scripts
-│   ├── fastp.slurm
-│   ├── fastqc.slurm
-│   ├── featureCounts.slurm
-│   ├── hiast2-index.slurm
-│   ├── mapping-and-sorting.slurm
-│   ├── multiqc.slurm
-│   └── sort_mapping_statistics.sh
+│   ├── fastqc.slurm
+│   ├── multiqc.slurm
+│   ├── fastp.slurm
+│   ├── hisat2-index.slurm
+│   ├── mapping-and-sorting.slurm
+│   ├── featureCounts.slurm
+│   └── sort_mapping_statistics.sh
+├── Rscripts
+│   ├── count_analysis.R
+│   ├── differential_expression_analysis.R
+│   ├── PCA.R
+│   ├── overrepresentation_analysis.R
+│   ├── gsea_analysis.R
+│   └── volcano_and_hist.R
 └── supplementary_data
     ├── GSEA
-    │   ├── gseaplot2_antigen.png
-    │   ├── gseaplot2_interferon.png
-    │   ├── gseaplot2_mitochondrial.png
-    │   ├── gseaplot2_ribosomal.png
-    │   └── gseaplot2_top10_all_terms.png
+    │   ├── gseaplot2_antigen.png
+    │   ├── gseaplot2_interferon.png
+    │   ├── gseaplot2_mitochondrial.png
+    │   ├── gseaplot2_ribosomal.png
+    │   └── gseaplot2_top10_all_terms.png
     ├── featureCounts_summary.csv
     ├── hisat2_mapping_metrics.csv
     ├── metadata.txt
     ├── multiqc_fastqc_after_fastp.csv
     ├── multiqc_fastqc_before_fastp.csv
-    ├── overrepresented_sequences_alignement.txt
+    ├── overrepresented_sequences_alignment.txt
     └── sessionInfo_R_analysis.txt
 ```
 
+The raw reads, the GRCm39 reference files and the pipeline outputs (`output/`, `ref-genome/`) are not included in the repository and are excluded by `.gitignore`. The R scripts create `Input/`, `Output/` and `Figures/` inside `Rscripts/` when they run.
+
 ### Directory contents
 
-**`scripts/`** holds the command-line pipeline, run on an HPC cluster with SLURM:
+**`scripts/`** holds the command-line pipeline, run on an HPC cluster with SLURM and Apptainer containers:
 
 - `fastqc.slurm`: quality control of raw reads with FastQC (v0.12.1).
 - `multiqc.slurm`: aggregates FastQC reports with MultiQC (v1.19).
-- `fastp.slurm`: adapter detection and quality/length trimming with fastp (v0.24.1).
-- `hisat2-index.slurm`: builds the HISAT2 index for the GRCm39 mouse reference genome.
-- `mapping-and-sorting.slurm`: aligns cleaned reads with HISAT2 (v2.2.1) and sorts and indexes BAM files with Samtools (v1.20).
-- `featureCounts.slurm`: counts reads per gene with featureCounts (v2.0.6).
-- `sort_mapping_statistics.sh`: collects mapping statistics for summary.
+- `fastp.slurm`: adapter detection and quality and length trimming with fastp (v0.24.1), run as a 15-task array, one task per sample.
+- `hisat2-index.slurm`: unzips the GRCm39 primary assembly FASTA if needed and builds the HISAT2 index.
+- `mapping-and-sorting.slurm`: aligns trimmed reads with HISAT2 (v2.2.1) and pipes the output directly into Samtools (v1.20) to produce sorted, indexed BAM files. Run as a 15-task array.
+- `featureCounts.slurm`: counts read pairs per gene with featureCounts (v2.0.6).
+- `sort_mapping_statistics.sh`: parses the HISAT2 summaries in the mapping job logs and writes a per-sample table with mean, median, minimum and maximum rows, plus a separate summary table.
 
 **`Rscripts/`** holds the R analysis, run in R (v4.6.2) with DESeq2 (v1.53.7):
 
-- `count_analysis.R`: imports the featureCounts output, builds the DESeq2 object, runs the differential expression analysis and exports results.
-- `differential_expression_analysis.R`: DE result summaries, MA plots and volcano plots for the contrasts.
-- `volcano_and_hist.R`: volcano plots and p-value histograms.
-- `PCA.R`: principal component analysis of the top 500 most variable VST-transformed genes.
-- `overrepresentation_analysis.R`: GO Biological Process overrepresentation analysis with `enrichGO` and `compareCluster`.
-- `gsea_analysis.R`: gene set enrichment analysis of GO Biological Process terms.
+- `count_analysis.R`: imports the featureCounts output, builds the DESeq2 object, filters low-count genes, runs the DESeq2 model and computes the five result sets. Saves the DESeq2 object and results as `.rds` files.
+- `differential_expression_analysis.R`: MA plot, volcano plot and heatmaps (top 20 genes, sample distances) for the genotype × condition interaction contrast.
+- `PCA.R`: principal component analysis of VST-transformed counts.
+- `overrepresentation_analysis.R`: GO Biological Process overrepresentation analysis with `enrichGO`, separate up- and downregulated analysis with `compareCluster`, and gene-concept network plots.
+- `gsea_analysis.R`: gene set enrichment analysis of GO Biological Process terms, ranked by the interaction contrast.
+- `volcano_and_hist.R`: volcano plot with interferon defence genes labelled, and normalised count plots for selected defence genes.
 
 **`supplementary_data/`** holds QC and mapping outputs, sample metadata, and selected figures:
 
@@ -76,7 +79,7 @@ rna-sequencing-class-2026
 - `overrepresented_sequences_alignment.txt`: BLAST identification of overrepresented sequences.
 - `hisat2_mapping_metrics.csv`: alignment rates per sample.
 - `featureCounts_summary.csv`: read assignment summary.
-- `metadata.txt`: sample metadata and group assignments.
+- `metadata.txt`: sample accessions, group assignments and sample IDs.
 - `GSEA/`: GSEA enrichment plots for selected GO terms.
 - `sessionInfo_R_analysis.txt`: R session and package versions.
 
@@ -88,87 +91,141 @@ Raw RNA-seq data come from Singhania et al. (2019), reference 1 below. The 15 bl
 
 ### Quality control and trimming
 
-Read quality was assessed with FastQC (v0.12.1) using default settings and summarised with MultiQC (v1.19). Reads were then trimmed with fastp (v0.24.1) using default quality and length filtering, with automatic adapter detection for paired-end reads. Quality was checked again after trimming.
+Read quality was assessed with FastQC (v0.12.1) on the raw reads, using default settings, and summarised with MultiQC (v1.19). Reads were trimmed with fastp (v0.24.1) using its default quality and length filters, with automatic adapter detection for paired-end data (`--detect_adapter_for_pe`). FastQC and MultiQC were then run again on the trimmed reads to check the result.
 
-Overrepresented sequences were identified by BLAST against the NCBI nucleotide database (https://blast.ncbi.nlm.nih.gov/Blast.cgi) to determine their origin.
+Overrepresented sequences reported by FastQC were identified by BLAST against the NCBI nucleotide database (https://blast.ncbi.nlm.nih.gov/Blast.cgi) to determine their origin. This BLAST step is not scripted in this repository.
 
 ### Alignment and quantification
 
-Cleaned reads were aligned with HISAT2 (v2.2.1) with `--rna-strandness RF` to the GRCm39 mouse reference genome (`Mus_musculus.GRCm39.dna.primary_assembly.fa.gz`) and annotation (`Mus_musculus.GRCm39.116.gtf.gz`) from Ensembl release 116. The genome and annotation checksums were compared with the published values to verify completeness. SAM files were converted to BAM, sorted by genomic coordinate and indexed with Samtools (v1.20).
+Trimmed reads were aligned with HISAT2 (v2.2.1) using `--rna-strandness RF` to the GRCm39 mouse reference genome (`Mus_musculus.GRCm39.dna.primary_assembly.fa.gz`) and the Ensembl release 116 annotation (`Mus_musculus.GRCm39.116.gtf.gz`). The genome and annotation files were checked against published checksums before use. HISAT2 output was piped directly into `samtools sort` (v1.20), giving one coordinate-sorted, indexed BAM file per sample.
 
-Reads were counted with featureCounts (v2.0.6) in paired-end mode, counting read pairs with reverse-stranded assignment (`-s 2`) to exons. Multimapped reads were not counted, which may undercount repeats and genes with paralogues.
+Reads were counted with featureCounts (v2.0.6) in paired-end mode (`-p --countReadPairs`), with reverse-stranded assignment (`-s 2`) to exons (`-t exon`) grouped by `gene_id`. Multimapped reads were not counted, which may undercount repeats and genes with paralogues.
 
 ### Differential expression
 
-Raw counts were imported into DESeq2 (v1.53.7) with the design `~ Group`. Genes with fewer than 10 total counts across all samples were removed. Differentially expressed genes were defined as those with an adjusted p-value below 0.05.
+Counts were imported from the featureCounts output and reordered to match the sample metadata. Samples were renamed to sample IDs of the form `Blood_<genotype>_<condition>_<n>`. Genes with fewer than 10 counts summed across all samples were removed.
 
-The genotype × condition interaction was tested with the following contrast:
+DESeq2 (v1.53.7) was run with the design `~ Group`, using `Blood_WT_Control` as the reference level. Differentially expressed genes were defined as those with an adjusted p-value (padj) below 0.05. For the volcano plots, genes were classed as up- or downregulated when padj < 0.05 and |log2 fold change| ≥ 1.
+
+The five result sets are listed under [Results](#results). The genotype × condition interaction was tested with the following contrast:
 
 $$\text{Interaction} = \left[\left(\text{DKO}_{\text{Case}} - \text{DKO}_{\text{Control}}\right) - \left(\text{WT}_{\text{Case}} - \text{WT}_{\text{Control}}\right)\right]$$
 
-The six pairwise contrasts analysed are listed under [Results](#results).
+### Sample clustering and QC plots
 
-### Sample clustering
+Counts were variance-stabilised with the VST method in DESeq2 using `blind = TRUE`, so the transformation does not use group information. Principal component analysis used the 500 most variable genes (the `plotPCA` default). Two heatmaps were also drawn: one of the 20 genes with the highest mean normalised counts, and one of Euclidean sample-to-sample distances.
 
-Counts were variance-stabilised with the VST method in DESeq2, using `blind = TRUE` so the transformation is unbiased by group. Principal component analysis of the top 500 most variable VST-transformed genes was used to assess clustering by group.
+### Gene-level plots
+
+The interaction contrast is shown as an MA plot and a volcano plot. Normalised counts (plus 1, log10 scale) of selected interferon-regulated genes (*Irgm1*, *Gbp5*, *Gbp2*, *Gbp2b*) are shown as boxplots per group. The volcano plot labels a curated list of interferon-inducible defence genes, including *Nos2*, guanylate-binding proteins (GBPs) and immunity-related GTPases (IRGs).
 
 ### Overrepresentation analysis
 
-Overrepresentation analysis used `enrichGO` from clusterProfiler (v4.22.1) with all tested genes as the background, the mouse annotation database `org.Mm.eg.db` (v3.24.6), Benjamini-Hochberg correction and the Biological Process ontology. Terms were considered significant at an adjusted p-value and q-value below 0.05. This analysis addresses general interferon-dependent biological changes.
+Overrepresentation analysis used `enrichGO` from clusterProfiler (v4.22.1) on the genes with padj < 0.05 for the interaction contrast. All tested genes were used as the background, with the mouse annotation database `org.Mm.eg.db` (v3.24.6), Benjamini-Hochberg correction and the Biological Process ontology. Terms were considered significant at an adjusted p-value and q-value below 0.05. This analysis addresses general interferon-dependent biological changes.
 
-Upregulated and downregulated genes were tested separately for GO Biological Process enrichment using `compareCluster` (clusterProfiler v4.22.1), with all tested genes as the background, `org.Mm.eg.db` (v3.24.6), Benjamini-Hochberg correction and a p-value cutoff of 0.05.
+Upregulated and downregulated genes were tested separately with `compareCluster`, using the same annotation, the same background, Benjamini-Hochberg correction and a p-value cutoff of 0.05.
+
+Genes that connect several terms in the gene-concept network of four selected terms ("activation of innate immune response", "response to type II interferon", "response to interferon-beta" and "response to virus") were defined as bridge genes. They are exported as a table and plotted by log2 fold change, with defence genes highlighted.
 
 ### Gene set enrichment analysis
 
-GSEA was performed on all tested genes ranked by their DESeq2 Wald statistic. The analysis used the `gseGO` function of clusterProfiler (v4.22.1) with `org.Mm.eg.db` (v3.24.6), restricted to Biological Process terms with 10 to 500 genes, Benjamini-Hochberg correction, and a random seed of 42 for reproducible permutations. The number of permutations was left at the default (1000).
+GSEA was run on all tested genes ranked by the DESeq2 Wald statistic of the interaction contrast. It used the `gseGO` function of clusterProfiler (v4.22.1) with `org.Mm.eg.db` (v3.24.6), restricted to Biological Process terms with 10 to 500 genes, Benjamini-Hochberg correction and p-value cutoff 0.05. The random seed was set to 42 for reproducible results. Permutations use the clusterProfiler defaults.
 
 ## Software and packages
+
+### R packages
+
+R session information was recorded on Windows 11 with R 4.6.2. The full list is in `supplementary_data/sessionInfo_R_analysis.txt`.
 
 | Package | Version |
 |---------|---------|
 | tidyverse | 2.0.0 |
 | dplyr | 1.2.1 |
 | magrittr | 2.0.5 |
+| tidyr | 1.3.2 |
+| stringr | 1.6.0 |
+| readr | 2.2.0 |
 | DESeq2 | 1.53.7 |
 | pheatmap | 1.0.13 |
 | RColorBrewer | 1.1-3 |
-| readr | 2.2.0 |
-| ggtext | 0.2.0 |
-| tidyr | 1.3.2 |
-| stringr | 1.6.0 |
-| clusterProfiler | 4.22.1 |
-| enrichplot | 2.0.0 |
-| org.Mm.eg.db | 3.24.6 |
 | ggplot2 | 4.0.4 |
-| DOSE | 4.8.0 |
-| ggridges | 0.5.7 |
+| ggtext | 0.2.0 |
 | ggrepel | 0.9.8 |
 | patchwork | 1.3.2 |
+| clusterProfiler | 4.22.1 |
+| enrichplot | 2.0.0 |
+| DOSE | 4.8.0 |
+| ggridges | 0.5.7 |
+| org.Mm.eg.db | 3.24.6 |
+| AnnotationDbi | 1.76.1 |
 
-The full R session information is in `supplementary_data/sessionInfo_R_analysis.txt`.
+### Command-line tools
+
+| Tool | Version | Apptainer image |
+|------|---------|-----------------|
+| FastQC | 0.12.1 | `fastqc-0.12.1.sif` |
+| MultiQC | 1.19 | `multiqc-1.19.sif` |
+| fastp | 0.24.1 | `fastp_0.24.1.sif` |
+| HISAT2 | 2.2.1 | `hisat2_samtools_408dfd02f175cd88.sif` |
+| Samtools | 1.20 | `hisat2_samtools_408dfd02f175cd88.sif` |
+| featureCounts (Subread) | 2.0.6 | `subread_2.0.6.sif` |
+
+### Compute resources
+
+| Script | Jobs | CPUs | Memory per CPU | Time limit |
+|--------|------|------|----------------|------------|
+| `fastqc.slurm` | 1 | 1 | 1000 MB | 1 h 30 min |
+| `multiqc.slurm` | 1 | 1 | 1000 MB | 2 h |
+| `fastp.slurm` | 15 (array) | 4 | 1000 MB | 1 h |
+| `hisat2-index.slurm` | 1 | 1 | 8000 MB | 3 h |
+| `mapping-and-sorting.slurm` | 15 (array) | 4 | 25 GB | 4 h |
+| `featureCounts.slurm` | 1 | 4 | 1000 MB | 2 h |
+
+All jobs ran on the `pibu_el8` partition. The SLURM scripts use absolute paths under `/data/users/arickli/rna-seq-class/`, which must be changed for another user or cluster.
 
 ## Reproducing the analysis
 
-1. Run the SLURM scripts in `scripts/` in this order: `fastqc.slurm`, `multiqc.slurm`, `fastp.slurm`, `fastqc.slurm` and `multiqc.slurm` again on the trimmed reads, `hisat2-index.slurm`, `mapping-and-sorting.slurm`, `featureCounts.slurm`.
-2. Run `sort_mapping_statistics.sh` to collect mapping statistics.
-3. Run the R scripts in `Rscripts/` in this order: `count_analysis.R`, `differential_expression_analysis.R`, `PCA.R`, `overrepresentation_analysis.R`, `gsea_analysis.R`, `volcano_and_hist.R`.
+Raw reads for the 15 samples must be available on the cluster, and the GRCm39 primary assembly FASTA and Ensembl release 116 GTF must be downloaded to `ref-genome/`. The scripts expect the raw reads in `/data/courses/rnaseq_course/toxoplasma_de/reads_Blood`.
 
-The R scripts use `setwd()` with paths from the original machine. Change these to your own working directory before running.
+1. Run the SLURM scripts in `scripts/` in this order:
+   1. `fastqc.slurm` on the raw reads.
+   2. `multiqc.slurm`.
+   3. `fastp.slurm`.
+   4. `fastqc.slurm` again, with `DATASTORE` and `OUTDIR` pointed at the trimmed reads and a new output folder.
+   5. `multiqc.slurm` again on the trimmed-read FastQC output.
+   6. `hisat2-index.slurm`.
+   7. `mapping-and-sorting.slurm`.
+   8. `featureCounts.slurm`.
+2. Run `sort_mapping_statistics.sh` from the project folder that contains `output/` to collect mapping statistics.
+3. Copy `output/counts/gene_counts.txt` to `Rscripts/Input/gene_counts.txt` and `supplementary_data/metadata.txt` to `Rscripts/Input/metadata.txt`.
+4. From the `Rscripts/` folder, run the R scripts in this order: `count_analysis.R`, `differential_expression_analysis.R`, `PCA.R`, `overrepresentation_analysis.R`, `gsea_analysis.R`, `volcano_and_hist.R`.
+
+The R scripts read and write relative paths (`Input/`, `Output/`, `Figures/`), so they must be run from `Rscripts/`.
 
 ## Results
 
-The six DESeq2 contrasts are:
+DESeq2 produced five result sets, saved as `Output/deseq2_res_list.rds`:
 
-| Contrast name | Comparison |
-|---------------|------------|
+| Result name | Comparison |
+|-------------|------------|
 | `wt_case_vs_ctrl` | WT infected vs. WT uninfected |
 | `dko_case_vs_ctrl` | DKO infected vs. DKO uninfected |
 | `dko_case_vs_wt_case` | DKO infected vs. WT infected |
 | `dko_control_vs_wt_ctrl` | DKO uninfected vs. WT uninfected |
-| `dko_control_vs_wt_case` | DKO uninfected vs. WT infected |
-| `dko_case_vs_wt_ctrl` | DKO infected vs. WT uninfected |
+| `res_interaction` | Genotype × condition interaction (see Methods) |
 
-Key outputs are the GSEA plots in `supplementary_data/GSEA/` and the quality control and mapping tables in `supplementary_data/`.
+The interaction contrast is the basis for the overrepresentation analysis, GSEA and most figures.
+
+Key figures are written to `Figures/` and the selected ones are copied to `supplementary_data/`:
+
+- `PCA_vst.png`: PCA of VST-transformed counts (`PCA.R`).
+- `MA_plot_res_interaction.png`, `volcano_res_interaction.png`, `heatmap_top20_vst.png` and `sample_distances_vst.png` (`differential_expression_analysis.R`).
+- `Figures/ORA/`: GO barplot, dotplot, gene-concept network, enrichment map, treeplot, and up- vs. downregulated plots (`overrepresentation_analysis.R`).
+- `bridge_genes_log2FC_highlighted.png` (`overrepresentation_analysis.R`).
+- `volcano_defence_labelled_updown.png`, `defence_genes_boxplot.png` and `defence_genes_boxplot_horizontal.png` (`volcano_and_hist.R`).
+- `Figures/GSEA/`: ridgeplot of the top 10 terms and gseaplot2 plots for the top terms and for interferon, antigen presentation, mitochondrial translation and ribosome biogenesis (`gsea_analysis.R`). Copies of the gseaplot2 figures are in `supplementary_data/GSEA/`.
+
+The quality control and mapping tables are in `supplementary_data/`.
 
 ## References
 
