@@ -189,7 +189,7 @@ Raw reads for the 15 samples must be available on the cluster, and the GRCm39 pr
 
 1. Run the SLURM scripts in `scripts/` in this order:
    1. `fastqc.slurm` on the raw reads.
-   2. `multiqc.slurm`.
+   2. `multiqc.slurm` (since the same script is used in multiple steps the input and output directories have to be adjusted).
    3. `fastp.slurm`.
    4. `fastqc.slurm` again, with `DATASTORE` and `OUTDIR` pointed at the trimmed reads and a new output folder.
    5. `multiqc.slurm` again on the trimmed-read FastQC output.
