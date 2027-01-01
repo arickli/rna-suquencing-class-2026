@@ -42,7 +42,7 @@ universe_ids <- unique(sub("\\..*$", "", rownames(dds)))
 
 # 2. put in a list as it is designed to run for multiple contrasts
 res_list <- list(
-  res_interaction       = res_interaction
+  res_interaction = res_interaction
 )
 
 # Helper function to extract DE Ensembl IDs (padj < 0.05)
@@ -80,17 +80,17 @@ ego_results <- lapply(res_list, function(res_obj) {
 saveRDS(ego_results, file = "Output/ego_results_BP.rds")
 
 # save all non-null GO tables as TSV files
-for (nm in names(ego_results)) {
-  if (!is.null(ego_results[[nm]])) {
-    write.table(
-      as.data.frame(ego_results[[nm]]),
-      file = paste0("Output/enrichGO_BP_", nm, ".tsv"),
-      sep = "\t",
-      quote = FALSE,
-      row.names = FALSE
-    )
-  }
-}
+# for (nm in names(ego_results)) {
+#   if (!is.null(ego_results[[nm]])) {
+#     write.table(
+#       as.data.frame(ego_results[[nm]]),
+#       file = paste0("Output/enrichGO_BP_", nm, ".tsv"),
+#       sep = "\t",
+#       quote = FALSE,
+#       row.names = FALSE
+#     )
+#   }
+# }
 
 
 
@@ -215,12 +215,6 @@ terms_of_interest <- c(
 ego_sub <- ego
 ego_sub@result <- ego@result[ego@result$Description %in% terms_of_interest, ]
 
-# Check that all four terms were found
-missing_terms <- setdiff(terms_of_interest, ego_sub@result$Description)
-if (length(missing_terms) > 0) {
-  warning("Not found in the enrichment result: ", paste(missing_terms, collapse = ", "))
-}
-
 p_cnet_sel <- cnetplot(
   ego_sub,
   showCategory = nrow(ego_sub@result),
@@ -231,7 +225,6 @@ p_cnet_sel <- cnetplot(
   ggtitle("GO Gene-Concept Network: selected terms")
 
 save_fig(p_cnet_sel, "cnetplot_selected_terms_BP.png", width = 12, height = 9)  
-
 
 
 # compareCluster analysis of up and down regulated GO genes
@@ -260,14 +253,6 @@ ck <- compareCluster(
 
 dotplot(ck, showCategory = 10) + ggtitle("GO enrichment: up vs down")
 barplot(ck, showCategory = 10) + ggtitle("GO enrichment: up vs down")
-
-
-# Step	Reason	Genes explained	Remaining
-# 1	Start: up-regulated genes in the DESeq2 summary	—	3,005
-# 2	Ensembl ID has no entry in org.Mm.eg.db (likely Ensembl release mismatch or retired IDs)	−586	2,419
-# 3	Entrez ID exists but has no GO annotation in any ontology (typically ncRNAs and pseudogenes)	−178	2,241
-# 4	Has GO annotation, but none in biological process (only MF or CC)	−55	2,186
-# 5	not identified	+4	2,190
 
 
 library(dplyr)
@@ -312,121 +297,3 @@ p_bar_ck_padj <- ggplot(ck_df,
   theme_bw(base_size = 11)
 
 save_fig(p_bar_ck_padj, "GO_barplot_up_vs_down_sorted_padj.png", width = 12, height = 8)
-
-
-
-
-
-
-
-
-library(dplyr)
-library(tidyr)
-
-# Long table: one row per gene per term, from the same object used for the cnetplot
-gene_long <- as.data.frame(ego_sub) |>
-  select(Description, geneID) |>
-  separate_rows(geneID, sep = "/") |>
-  rename(term = Description, gene = geneID)
-
-# 1. Genes for each of the four terms
-genes_by_term <- gene_long |>
-  group_by(term) |>
-  summarise(n_genes = n(), genes = paste(sort(gene), collapse = ", "))
-genes_by_term
-
-# 2. All unique genes shown in the plot
-cnet_genes <- sort(unique(gene_long$gene))
-length(cnet_genes)
-
-# 3. "Bridge" genes that connect two or more of the terms
-bridge_genes <- gene_long |>
-  count(gene, name = "n_terms") |>
-  filter(n_terms > 1) |>
-  arrange(desc(n_terms))
-bridge_genes$log2FC <- fc_vec[bridge_genes$gene]
-
-write.table(bridge_genes, "Output/cnetplot_selected_bridge_genes.tsv",
-            sep = "\t", quote = FALSE, row.names = FALSE)
-
-
-
-
-
-
-library(readr)
-library(ggtext)
-
-defence_genes <- c(
-  "Nos2", "Gbp2", "Gbp2b", "Gbp3", "Gbp5",
-  "Gbp6", "Gbp7", "Gbp8", "Igtp", "Irgm1", "Irgm2"
-)
-
-plot_df <- bridge_genes %>%
-  select(gene, log2FC) %>%
-  mutate(
-    highlight = ifelse(
-      gene %in% defence_genes,
-      "Defence genes",
-      "Other genes"
-    ),
-    gene = reorder(gene, log2FC)
-  )
-
-plot_df <- plot_df %>%
-  mutate(
-    gene_label = ifelse(
-      highlight == "Defence genes",
-      paste0(
-        "<span style='color:#E67E22; font-weight:bold;'>",
-        gene,
-        "</span>"
-      ),
-      as.character(gene)
-    )
-  )
-
-p_bridge <- ggplot(
-  plot_df,
-  aes(x = log2FC, y = gene, fill = highlight)
-) +
-  geom_col(width = 0.75) +
-  geom_vline(
-    xintercept = 0,
-    color = "black",
-    linewidth = 0.4
-  ) +
-  scale_fill_manual(
-    values = c(
-      "Defence genes" = "#E67E22",
-      "Other genes" = "grey75"
-    )
-  ) +
-  scale_y_discrete(
-    labels = setNames(plot_df$gene_label, plot_df$gene)
-  ) +
-  labs(
-    title = "Expression changes of selected bridge genes",
-    x = "log2 fold change",
-    y = NULL,
-    fill = NULL
-  ) +
-  theme_classic(base_size = 11) +
-  theme(
-    axis.text.y = ggtext::element_markdown(size = 7),
-    axis.text.x = element_text(size = 9),
-    plot.title = element_text(
-      hjust = 0.5,
-      face = "bold"
-    ),
-    legend.position = "top"
-  )
-
-ggsave(
-  "Figures/bridge_genes_log2FC_highlighted.png",
-  p_bridge,
-  width = 6,
-  height = 12,
-  dpi = 300,
-  bg = "white"
-)

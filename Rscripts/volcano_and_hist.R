@@ -63,7 +63,6 @@ set.seed(1)  # fixes label placement so the figure is reproducible
 p_volcano_ud <- ggplot(volcano_df, aes(x = log2FoldChange, y = neg_log10_padj)) +
   geom_point(aes(colour = status), size = 1.3, alpha = 0.65) +
   
-  # All defence genes: black rings, regardless of significance
   geom_point(
     data = defence_df,
     colour = "black",
@@ -76,7 +75,6 @@ p_volcano_ud <- ggplot(volcano_df, aes(x = log2FoldChange, y = neg_log10_padj)) 
   geom_vline(xintercept = c(-1, 1), linetype = "dashed", colour = "grey40") +
   geom_hline(yintercept = -log10(0.05), linetype = "dashed", colour = "grey40") +
   
-  # Label all defence genes, including non-significant ones
   geom_text_repel(
     data = defence_df,
     aes(label = symbol),
@@ -84,9 +82,9 @@ p_volcano_ud <- ggplot(volcano_df, aes(x = log2FoldChange, y = neg_log10_padj)) 
     fontface = "bold",
     size = 2.9,
     max.overlaps = Inf,
-    point.padding = 0.2,     # keeps labels clear of the rings
+    point.padding = 0.2,     
     box.padding = 0.5,
-    force = 3,               # pushes overlapping labels further apart
+    force = 3,            
     force_pull = 0.5,
     segment.colour = "grey15",
     segment.size = 0.7,

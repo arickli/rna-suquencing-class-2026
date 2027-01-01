@@ -1,4 +1,7 @@
 
+# this is not directly relevant in the report but it was used to look at the data and can be seen as supplementary information
+
+
 # set working directory to source file location
 
 # create folders if they are not yet present
