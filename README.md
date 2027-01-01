@@ -25,8 +25,7 @@ Fifteen samples were analysed in four groups. Uninfected samples are referred to
 │   ├── fastp.slurm
 │   ├── hisat2-index.slurm
 │   ├── mapping-and-sorting.slurm
-│   ├── featureCounts.slurm
-│   └── sort_mapping_statistics.sh
+│   └── featureCounts.slurm
 ├── Rscripts
 │   ├── count_analysis.R
 │   ├── differential_expression_analysis.R
@@ -62,12 +61,11 @@ The raw reads, the GRCm39 reference files and the pipeline outputs (`output/`, `
 - `hisat2-index.slurm`: unzips the GRCm39 primary assembly FASTA if needed and builds the HISAT2 index.
 - `mapping-and-sorting.slurm`: aligns trimmed reads with HISAT2 (v2.2.1) and pipes the output directly into Samtools (v1.20) to produce sorted, indexed BAM files. Run as a 15-task array.
 - `featureCounts.slurm`: counts read pairs per gene with featureCounts (v2.0.6).
-- `sort_mapping_statistics.sh`: parses the HISAT2 summaries in the mapping job logs and writes a per-sample table with mean, median, minimum and maximum rows, plus a separate summary table.
 
 **`Rscripts/`** holds the R analysis, run in R (v4.6.2) with DESeq2 (v1.53.7):
 
 - `count_analysis.R`: imports the featureCounts output, builds the DESeq2 object, filters low-count genes, runs the DESeq2 model and computes the five result sets. Saves the DESeq2 object and results as `.rds` files.
-- `differential_expression_analysis.R`: MA plot, volcano plot and heatmaps (top 20 genes, sample distances) for the genotype × condition interaction contrast.
+- `differential_expression_analysis.R`: MA plot, volcano plot and heatmaps for the genotype × condition interaction contrast (supplementary).
 - `PCA.R`: principal component analysis of VST-transformed counts.
 - `overrepresentation_analysis.R`: GO Biological Process overrepresentation analysis with `enrichGO`, separate up- and downregulated analysis with `compareCluster`, and gene-concept network plots.
 - `gsea_analysis.R`: gene set enrichment analysis of GO Biological Process terms, ranked by the interaction contrast.
@@ -107,7 +105,7 @@ Counts were imported from the featureCounts output and reordered to match the sa
 
 DESeq2 (v1.53.7) was run with the design `~ Group`, using `Blood_WT_Control` as the reference level. Differentially expressed genes were defined as those with an adjusted p-value (padj) below 0.05. For the volcano plots, genes were classed as up- or downregulated when padj < 0.05 and |log2 fold change| ≥ 1.
 
-The five result sets are listed under [Results](#results). The genotype × condition interaction was tested with the following contrast:
+The genotype × condition interaction was tested with the following contrast:
 
 $$\text{Interaction} = \left[\left(\text{DKO}_{\text{Case}} - \text{DKO}_{\text{Control}}\right) - \left(\text{WT}_{\text{Case}} - \text{WT}_{\text{Control}}\right)\right]$$
 
@@ -182,50 +180,6 @@ R session information was recorded on Windows 11 with R 4.6.2. The full list is 
 | `featureCounts.slurm` | 1 | 4 | 1000 MB | 2 h |
 
 All jobs ran on the `pibu_el8` partition. The SLURM scripts use absolute paths under `/data/users/arickli/rna-seq-class/`, which must be changed for another user or cluster.
-
-## Reproducing the analysis
-
-Raw reads for the 15 samples must be available on the cluster, and the GRCm39 primary assembly FASTA and Ensembl release 116 GTF must be downloaded to `ref-genome/`. The scripts expect the raw reads in `/data/courses/rnaseq_course/toxoplasma_de/reads_Blood`.
-
-1. Run the SLURM scripts in `scripts/` in this order:
-   1. `fastqc.slurm` on the raw reads.
-   2. `multiqc.slurm` (since the same script is used in multiple steps the input and output directories have to be adjusted).
-   3. `fastp.slurm`.
-   4. `fastqc.slurm` again, with `DATASTORE` and `OUTDIR` pointed at the trimmed reads and a new output folder.
-   5. `multiqc.slurm` again on the trimmed-read FastQC output.
-   6. `hisat2-index.slurm`.
-   7. `mapping-and-sorting.slurm`.
-   8. `featureCounts.slurm`.
-2. Run `sort_mapping_statistics.sh` from the project folder that contains `output/` to collect mapping statistics.
-3. Copy `output/counts/gene_counts.txt` to `Rscripts/Input/gene_counts.txt` and `supplementary_data/metadata.txt` to `Rscripts/Input/metadata.txt`.
-4. From the `Rscripts/` folder, run the R scripts in this order: `count_analysis.R`, `differential_expression_analysis.R`, `PCA.R`, `overrepresentation_analysis.R`, `gsea_analysis.R`, `volcano_and_hist.R`.
-
-The R scripts read and write relative paths (`Input/`, `Output/`, `Figures/`), so they must be run from `Rscripts/`.
-
-## Results
-
-DESeq2 produced five result sets, saved as `Output/deseq2_res_list.rds`:
-
-| Result name | Comparison |
-|-------------|------------|
-| `wt_case_vs_ctrl` | WT infected vs. WT uninfected |
-| `dko_case_vs_ctrl` | DKO infected vs. DKO uninfected |
-| `dko_case_vs_wt_case` | DKO infected vs. WT infected |
-| `dko_control_vs_wt_ctrl` | DKO uninfected vs. WT uninfected |
-| `res_interaction` | Genotype × condition interaction (see Methods) |
-
-The interaction contrast is the basis for the overrepresentation analysis, GSEA and most figures.
-
-Key figures are written to `Figures/` and the selected ones are copied to `supplementary_data/`:
-
-- `PCA_vst.png`: PCA of VST-transformed counts (`PCA.R`).
-- `MA_plot_res_interaction.png`, `volcano_res_interaction.png`, `heatmap_top20_vst.png` and `sample_distances_vst.png` (`differential_expression_analysis.R`).
-- `Figures/ORA/`: GO barplot, dotplot, gene-concept network, enrichment map, treeplot, and up- vs. downregulated plots (`overrepresentation_analysis.R`).
-- `bridge_genes_log2FC_highlighted.png` (`overrepresentation_analysis.R`).
-- `volcano_defence_labelled_updown.png`, `defence_genes_boxplot.png` and `defence_genes_boxplot_horizontal.png` (`volcano_and_hist.R`).
-- `Figures/GSEA/`: ridgeplot of the top 10 terms and gseaplot2 plots for the top terms and for interferon, antigen presentation, mitochondrial translation and ribosome biogenesis (`gsea_analysis.R`). Copies of the gseaplot2 figures are in `supplementary_data/GSEA/`.
-
-The quality control and mapping tables are in `supplementary_data/`.
 
 ## References
 
